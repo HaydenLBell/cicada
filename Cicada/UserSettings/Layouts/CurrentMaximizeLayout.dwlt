@@ -24,7 +24,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 100}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 20311
+  controlID: 23482
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -96,7 +96,7 @@ MonoBehaviour:
     m_HSlider: 0
     m_VSlider: 0
     m_IgnoreScrollWheelUntilClicked: 0
-    m_EnableMouseInput: 1
+    m_EnableMouseInput: 0
     m_EnableSliderZoomHorizontal: 0
     m_EnableSliderZoomVertical: 0
     m_UniformScale: 1
@@ -152,7 +152,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 100}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 20260
+  controlID: 23483
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -178,7 +178,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 50}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 20207
+  controlID: 23484
   draggingID: 0
 --- !u!114 &5
 MonoBehaviour:
@@ -246,9 +246,9 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: acabfdff
-      m_LastClickedID: -152660
-      m_ExpandedIDs: b4c4fdffc6dbfdff00defdffa48cfeffb48cfeffc88cfeffca8cfeff828dfeffe290feff98990100aa990100c09901006c9a0100f69a01002a9b0100aa9c0100ce9c0100809e01003a9f0100
+      m_SelectedIDs: 6233fcff
+      m_LastClickedID: -248990
+      m_ExpandedIDs: 6233fcff6633fcff6c33fcff7633fcff7e36fcff9ed0fcff1ed1fcff24d1fcff2ad1fcff30d1fcff48d1fcff4ad1fcffb4c4fdff00defdffa48cfeffb48cfeffc88cfeffca8cfeff828dfeffe290feff98990100a2990100aa990100c0990100529a01006c9a0100f69a01002a9b01003e9b0100aa9c0100ce9c0100809e01003a9f0100529f0100
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -300,7 +300,7 @@ MonoBehaviour:
   - {fileID: 8}
   - {fileID: 9}
   m_Selected: 0
-  m_LastSelected: 2
+  m_LastSelected: 1
 --- !u!114 &8
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1054,7 +1054,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 50}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 20261
+  controlID: 23538
   draggingID: 0
 --- !u!114 &11
 MonoBehaviour:
@@ -1349,7 +1349,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets
+    - Assets/Add-Ons/FPS Framework/Prefabs/Weapons
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1359,17 +1359,17 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 68
   m_LastFolders:
-  - Assets
+  - Assets/Add-Ons/FPS Framework/Prefabs/Weapons
   m_LastFoldersGridSize: 68
   m_LastProjectPath: E:\Dev\Game Development\Unity\Projects\Main Projects\Project
     Cicada\cicada\Cicada
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 79}
-    m_SelectedIDs: 70880100
-    m_LastClickedID: 100464
-    m_ExpandedIDs: 00000000a8880100aa880100ac880100ae8801004ea0010050a0010000ca9a3bffffff7f
+    scrollPos: {x: 0, y: 271}
+    m_SelectedIDs: b0270400
+    m_LastClickedID: 272304
+    m_ExpandedIDs: 0000000070880100a8880100aa880100ac880100ae8801004ea0010050a0010058a0010000ca9a3bffffff7f
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1424,8 +1424,8 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs: acabfdff
-    m_LastClickedInstanceID: -152660
+    m_SelectedInstanceIDs: 6233fcff
+    m_LastClickedInstanceID: -248990
     m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs: c6230000a0a40800a4a700008c6f00005c440000700001005647010000000000fee20100
     m_RenameOverlay:
