@@ -6,7 +6,6 @@ using System.Reflection;
 
 namespace Akila.FPSFramework
 {
-    [AddComponentMenu("Akila/FPS Framework/Player/Inventory")]
     public class Inventory : MonoBehaviour, IInventory
     {
         public List<InventoryItem> startItems = new List<InventoryItem>();
