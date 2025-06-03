@@ -6,14 +6,17 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Menus/Main Menu Scene/Main Menu.unity
+    path: Assets/Data/Scenes/Menus/Main Menu Scene/SC_00_MainMenu.unity
     guid: ac101b9ed944cf947b30259ece7eb5aa
   - enabled: 1
-    path: Assets/Scenes/Gameplay/Demo Scene/Demo.unity
+    path: Assets/Data/Scenes/Menus/Loading/Loading.unity
+    guid: 75e5571c0de96ac4a84aadc041f9d80e
+  - enabled: 1
+    path: Assets/Data/Scenes/Gameplay/Demo Scene/Demo.unity
     guid: c604dab8d2dc4c845b0a15de6b5edc02
   - enabled: 1
-    path: Assets/Scenes/Menus/Loading.unity
-    guid: 75e5571c0de96ac4a84aadc041f9d80e
+    path: Assets/Data/Scenes/Gameplay/Mission Scenes/SC_01_HOTEL.unity
+    guid: 07fe3eea1adb0cc4c910e6b86295388f
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: fe0ad163545f89b47813a7b41af4a66a,
       type: 3}
