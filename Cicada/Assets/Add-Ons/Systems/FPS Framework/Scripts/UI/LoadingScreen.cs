@@ -213,7 +213,7 @@ namespace Akila.FPSFramework
             if (instance == null)
             {
                 // Load the "Loading" scene asynchronously without unloading the current scene.
-                SceneManager.LoadSceneAsync("00_Loading");
+                SceneManager.LoadSceneAsync("Loading");
 
                 Initialized = true;
             }

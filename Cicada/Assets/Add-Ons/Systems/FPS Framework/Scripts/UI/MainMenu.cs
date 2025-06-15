@@ -1,3 +1,6 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine.SceneManagement;
 using UnityEngine;
 
 namespace Akila.FPSFramework
@@ -9,6 +12,8 @@ namespace Akila.FPSFramework
         {
             LoadingScreen.LoadScene(name);
         }
+
+        
 
         public void Quit()
         {
