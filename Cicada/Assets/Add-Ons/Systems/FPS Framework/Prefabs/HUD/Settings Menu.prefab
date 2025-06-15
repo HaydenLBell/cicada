@@ -218,8 +218,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4c872cc52c72d940a966e7fdfcbbf90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  path: Settings Preset BIRP/Video/Shadow Distance
-  selectedPathIndex: 13
+  path: Settings Preset URP/Video/Shadow Distance
+  selectedPathIndex: 19
 --- !u!1 &197556137032960084
 GameObject:
   m_ObjectHideFlags: 0
@@ -872,8 +872,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4c872cc52c72d940a966e7fdfcbbf90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  path: Settings Preset BIRP/Video/Soft Shadows
-  selectedPathIndex: 15
+  path: Settings Preset URP/Video/Soft Shadows
+  selectedPathIndex: 21
 --- !u!1 &955838448463803481
 GameObject:
   m_ObjectHideFlags: 0
@@ -3571,8 +3571,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4c872cc52c72d940a966e7fdfcbbf90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  path: Settings Preset BIRP/Video/MSAA
-  selectedPathIndex: 11
+  path: Settings Preset URP/Video/MSAA
+  selectedPathIndex: 17
 --- !u!1 &2890534489148030064
 GameObject:
   m_ObjectHideFlags: 0
@@ -5272,8 +5272,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4c872cc52c72d940a966e7fdfcbbf90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  path: Settings Preset BIRP/Video/Shadow Quality
-  selectedPathIndex: 12
+  path: Settings Preset URP/Video/Shadow Quality
+  selectedPathIndex: 18
 --- !u!1 &3879006602048852999
 GameObject:
   m_ObjectHideFlags: 0
@@ -5702,7 +5702,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 3961204817014645414}
   m_Direction: 2
   m_Value: 1.0000001
-  m_Size: 0.4689313
+  m_Size: 0.153649
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -7947,8 +7947,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4c872cc52c72d940a966e7fdfcbbf90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  path: Settings Preset BIRP/Video/Shadow Casecade
-  selectedPathIndex: 14
+  path: Settings Preset URP/Video/Shadow Casecade
+  selectedPathIndex: 20
 --- !u!1 &4336613918600280814
 GameObject:
   m_ObjectHideFlags: 0
@@ -12614,7 +12614,7 @@ MonoBehaviour:
   m_FillRect: {fileID: 1850582086011820658}
   m_HandleRect: {fileID: 0}
   m_Direction: 0
-  m_MinValue: 1
+  m_MinValue: 30
   m_MaxValue: 240
   m_WholeNumbers: 1
   m_Value: 165
@@ -12903,8 +12903,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4c872cc52c72d940a966e7fdfcbbf90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  path: Settings Preset BIRP/Video/Post-Process
-  selectedPathIndex: 16
+  path: Settings Preset URP/Video/Post-Process
+  selectedPathIndex: 22
 --- !u!1 &8534136567794296720
 GameObject:
   m_ObjectHideFlags: 0
