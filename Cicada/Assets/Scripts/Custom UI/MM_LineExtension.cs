@@ -14,6 +14,11 @@ namespace hb.cicada
 
         private Vector2 _size;
 
+
+        // Temporary *1*
+        [SerializeField] GameObject operationalMenu;
+        [SerializeField] GameObject graphicalMenu;
+
         void Start()
         {
             _rt = line.GetComponent<RectTransform>();
@@ -32,6 +37,13 @@ namespace hb.cicada
             {
                 _current = _target;
                 _animating = false;
+
+                // Temporary *1*.
+                // Replace with "Press Any Key To Start".
+                graphicalMenu.SetActive(false);
+                operationalMenu.SetActive(true);
+
+
                 Destroy(GetComponent<MM_LineExtension>());
             }
 
