@@ -152,6 +152,7 @@ namespace Akila.FPSFramework
         /// </summary>
         public bool readyToReload { get; protected set; }
 
+        
         /// <summary>
         /// Controls the visibility of the HUD.
         /// </summary>
