@@ -10,7 +10,7 @@ namespace Akila.FPSFramework
     [AddComponentMenu("Akila/FPS Framework/Managers/Spwan Manager")]
     public class SpawnManager : MonoBehaviour
     {
-        public List<SpwanableObject> spwanableObjects = new List<SpwanableObject>();
+        public List<SpwanableObject> spawnableObjects = new List<SpwanableObject>();
         public float spawnRadius = 5;
         public float respawnDelay = 5;
 
@@ -41,14 +41,14 @@ namespace Akila.FPSFramework
 
             if (Application.isPlaying == false) return;
 
-            GameObject obj = spwanableObjects.Find(x => x.name == actorObjName).obj;
+            GameObject obj = spawnableObjects.Find(x => x.name == actorObjName).obj;
 
             SpawnActor(obj);
         }
 
         public void SpawnActor(string actorObjName)
         {
-            GameObject obj = spwanableObjects.Find(x => x.name == actorObjName).obj;
+            GameObject obj = spawnableObjects.Find(x => x.name == actorObjName).obj;
 
             SpawnActor(obj);
         }

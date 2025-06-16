@@ -116,7 +116,7 @@ namespace Akila.FPSFramework
             CharacterManager = GetComponentInParent<CharacterManager>();
             audioFiltersManager = FindObjectOfType<AudioListener>().GetComponent<AudioFiltersManager>();
             characterInput = GetComponentInParent<CharacterInput>();
-            settingsManager = FindObjectOfType<SettingsManager>();
+            settingsManager = FindAnyObjectByType<SettingsManager>();
         }
 
         private void InitializeLean()

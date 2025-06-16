@@ -407,7 +407,7 @@ GameObject:
   - component: {fileID: 1069960484613499421}
   - component: {fileID: 1069960484613499422}
   m_Layer: 12
-  m_Name: Spec Ops 1911
+  m_Name: Pistol_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -442,7 +442,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4cf5bb42081a40a4484bd38dfdf7dbd6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Name: Spec Ops 1911
+  Name: Pistol_1
   preset: {fileID: 11400000, guid: 92964d8377426f74daf48a1b11442491, type: 2}
   muzzle: {fileID: 911312323238108233}
   casingEjectionPort: {fileID: 597552345267094241}
@@ -482,7 +482,7 @@ MonoBehaviour:
   - type: Sight
     name: 
   - type: Muzzle
-    name: Suppressor
+    name: 
   - type: Stock
     name: 
   - type: Laser
@@ -9011,11 +9011,6 @@ PrefabInstance:
       propertyPath: looping
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4347806881633929986, guid: 3cf04fae82f4c9b43879ff75a02b0dd7,
-        type: 3}
-      propertyPath: m_Layer
-      value: 12
-      objectReference: {fileID: 0}
     - target: {fileID: 4348129367022908319, guid: 3cf04fae82f4c9b43879ff75a02b0dd7,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -9060,11 +9055,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalPosition.z
       value: 0.91
-      objectReference: {fileID: 0}
-    - target: {fileID: 5230265287539199282, guid: 3cf04fae82f4c9b43879ff75a02b0dd7,
-        type: 3}
-      propertyPath: m_Layer
-      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 5920350998016103759, guid: 3cf04fae82f4c9b43879ff75a02b0dd7,
         type: 3}

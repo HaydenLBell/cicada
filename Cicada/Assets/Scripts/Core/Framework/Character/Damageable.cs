@@ -137,6 +137,7 @@ namespace Akila.FPSFramework
 
         private void Die()
         {
+
             if (!isActive) return;
 
             if(type == HealthType.Player)
@@ -171,7 +172,7 @@ namespace Akila.FPSFramework
 
             if (Actor.respawnable)
             {
-                Actor.Respwan(SpawnManager.Instance.respawnDelay);
+                Actor.Respawn(SpawnManager.Instance.respawnDelay);
             }
         }
 

@@ -115,14 +115,18 @@ namespace Akila.FPSFramework
             damageable.deadConfirmed = true;
         }
 
-        public void Respwan(float respawnDelay)
+        public void Respawn(float respawnDelay)
         {
+
             onRespawn?.Invoke();
             if (respawnActive == false) return;
 
-            SpawnManager spawnManager = FindObjectOfType<SpawnManager>();
+            SpawnManager spawnManager = FindFirstObjectByType<SpawnManager>();
             
-            spawnManager.SpawnActor("bot", respawnDelay);
+            spawnManager.SpawnActor(actorName, respawnDelay);
+
+            // this is respawning a billion bc its respawning a player for every time respawn is called
+            //spawnManager.SpawnActor("Player", respawnDelay); // spawns like a billion for some reason
         }
     }
 }
