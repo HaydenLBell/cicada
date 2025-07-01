@@ -11,6 +11,7 @@ namespace Akila.FPSFramework
         public List<InventoryItem> startItems = new List<InventoryItem>();
         public List<InventoryItem> items = new List<InventoryItem>();
         public List<InventoryCollectable> collectables = new List<InventoryCollectable>();
+        public List<InventoryCollectable> keys = new List<InventoryCollectable>();
 
         [Space]
         public InventoryItem defaultItem;
@@ -40,6 +41,7 @@ namespace Akila.FPSFramework
         InventoryItem IInventory.defaultItem { get => defaultItem; set => defaultItem = value; }
         public InventoryItem currentDefaultItem { get => _defaultItem; set => _defaultItem = value; }
         List<InventoryCollectable> IInventory.collectables { get => collectables; }
+        List<InventoryCollectable> IInventory.keys { get => keys; }
 
         private void Start()
         {

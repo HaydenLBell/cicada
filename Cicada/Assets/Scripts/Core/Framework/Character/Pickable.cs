@@ -6,7 +6,6 @@ using Akila.FPSFramework.Internal;
 
 namespace Akila.FPSFramework
 {
-    [AddComponentMenu("Akila/FPS Framework/Player/Pickable")]
     public class Pickable : Item, IInteractable
     {
         [Tooltip("Display name used when showing the interaction prompt.")]
@@ -21,6 +20,8 @@ namespace Akila.FPSFramework
         [Tooltip("Unique identifier for this collectable (used if type is 'Collectable').")]
         public InventoryCollectableIdentifier collectableIdentifier;
 
+        public InventoryCollectableIdentifier keyIdentifier;
+
         [Tooltip("Optional sound clip played when this item is interacted with.")]
         public AudioClip interactSound;
 
@@ -29,6 +30,10 @@ namespace Akila.FPSFramework
 
         [HideInInspector] public UnityEvent<GameObject> onInteractWithItem;
         [HideInInspector] public UnityEvent<GameObject> onInteractWithAmmo;
+        [HideInInspector] public UnityEvent<GameObject> onInteractWithKey; // Not certain this is needed
+
+        public static Dictionary<InventoryCollectableIdentifier, UnityEvent<GameObject>> keyPickupEvents
+         = new Dictionary<InventoryCollectableIdentifier, UnityEvent<GameObject>>();
 
         public void Interact(InteractionsManager source)
         {
@@ -53,6 +58,9 @@ namespace Akila.FPSFramework
                 case PickableType.Collectable:
                     InteractWithCollectable(source);
                     break;
+                case PickableType.Key:
+                    InteractWithKey(source);
+                    break;
                 default:
                     Debug.LogWarning($"Unhandled pickable type: {type}", gameObject);
                     break;
@@ -61,7 +69,7 @@ namespace Akila.FPSFramework
 
         public string GetInteractionName()
         {
-            string info = $"{Name} - {type}";
+            string info = $"{Name}";
             return $"{interactionName} {info}";
         }
 
@@ -106,6 +114,7 @@ namespace Akila.FPSFramework
             Destroy(gameObject);
         }
 
+        // Generally refers to ammo. 
         public virtual void InteractWithCollectable(InteractionsManager source)
         {
             if (source == null || source.Inventory == null)
@@ -152,6 +161,58 @@ namespace Akila.FPSFramework
             Destroy(gameObject);
         }
 
+        public virtual void InteractWithKey(InteractionsManager source)
+        {
+            if (!keyPickupEvents.ContainsKey(collectableIdentifier))
+                keyPickupEvents[collectableIdentifier] = new UnityEvent<GameObject>();
+
+            keyPickupEvents[collectableIdentifier]?.Invoke(source.gameObject);
+
+
+            if (source == null || source.Inventory == null)
+            {
+                Debug.LogError("Missing source or inventory reference during collectable interaction.", gameObject);
+                return;
+            }
+
+            GameObject player = source.transform.SearchFor<ICharacterController>()?.gameObject;
+            if (player != null)
+                onInteractWithKey?.Invoke(player);
+
+            IInventory inventory = source.Inventory;
+
+            InventoryCollectable key = inventory.keys
+                .FirstOrDefault(m => m.identifier == collectableIdentifier);
+
+            if (key == null)
+            {
+                key = new InventoryCollectable
+                {
+                    identifier = collectableIdentifier,
+                    count = collectableCount
+                };
+                inventory.keys.Add(key);
+            }
+            else
+            {
+                key.count += collectableCount;
+            }
+
+            if (inventory.items.Count > 0)
+            {
+                InventoryItem currentItem = inventory.items[inventory.currentItemIndex];
+                if (currentItem?.animators != null)
+                {
+                    foreach (Animator animator in currentItem.animators)
+                    {
+                        animator?.CrossFade("Pickup", 0.1f, 0, 0);
+                    }
+                }
+            }
+
+            Destroy(gameObject);
+        }
+
         [ContextMenu("Setup/Network Components")]
         private void SetupNetworkComponents()
         {
@@ -165,5 +226,6 @@ namespace Akila.FPSFramework
     {
         Item = 0,
         Collectable = 1,
+        Key = 2,
     }
 }

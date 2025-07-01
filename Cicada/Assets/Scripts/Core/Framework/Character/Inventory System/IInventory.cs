@@ -12,6 +12,7 @@ namespace Akila.FPSFramework
 
         //Fields
         List<InventoryCollectable> collectables { get; }
+        List<InventoryCollectable> keys { get; }
         public List<InventoryItem> startItems { get; set; }
         public List<InventoryItem> items { get; set; }
         public InventoryItem defaultItem { get; set; }

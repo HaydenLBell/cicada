@@ -15,6 +15,7 @@ namespace Akila.FPSFramework
         private SerializedProperty collectableIdentifierProp;
         private SerializedProperty collectableCountProp;
 
+
         private void OnEnable()
         {
             nameProp = serializedObject.FindProperty("Name");
@@ -52,6 +53,11 @@ namespace Akila.FPSFramework
                 EditorGUILayout.LabelField("Collectable Settings", EditorStyles.boldLabel);
                 EditorGUILayout.PropertyField(collectableIdentifierProp, new GUIContent("Collectable Identifier"));
                 EditorGUILayout.PropertyField(collectableCountProp, new GUIContent("Amount To Collect"));
+            }
+            else if (type == PickableType.Key)
+            {
+                EditorGUILayout.LabelField("Key Settings", EditorStyles.boldLabel);
+                EditorGUILayout.PropertyField(collectableIdentifierProp, new GUIContent("Key Identifier"));
             }
 
             serializedObject.ApplyModifiedProperties();

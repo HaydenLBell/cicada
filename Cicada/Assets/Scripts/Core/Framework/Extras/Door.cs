@@ -1,10 +1,12 @@
+using hb.cicada;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using System.Linq;
+using UnityEngine.Events;
 
 namespace Akila.FPSFramework 
 {
-    [AddComponentMenu("Akila/FPS Framework/Player/Door")]
     public class Door : MonoBehaviour, IInteractable
     {
         /// <summary>
@@ -46,20 +48,50 @@ namespace Akila.FPSFramework
         /// Indicates whether the door is open or closed.
         /// </summary>
         public bool isOpen { get; protected set; }
+        [SerializeField] public bool isLocked;
 
         /// <summary>
         /// The transform of the player who last interacted.
         /// </summary>
         public Transform interactionSource { get; protected set; }
 
+        // Key Required
+        [SerializeField] KeyProfileData keyRequired;
+
         /// <summary>
         /// Initializes the door's default rotation.
         /// </summary>
         protected virtual void Start()
         {
-            // Store the default rotation of the pivot point
             defaultRotation = pivot.eulerAngles;
+
+            if (isLocked)
+            {
+                interactionName = "Locked";
+
+                if (keyRequired == null)
+                {
+                    Debug.LogWarning($"Door '{gameObject.name}' has no keyRequired assigned.");
+                    return;
+                }
+
+                if (Pickable.keyPickupEvents.TryGetValue(keyRequired, out var existingEvent))
+                {
+                    existingEvent.AddListener(OnKeyPickedUp);
+                }
+                else
+                {
+                    var newEvent = new UnityEvent<GameObject>();
+                    newEvent.AddListener(OnKeyPickedUp);
+                    Pickable.keyPickupEvents[keyRequired] = newEvent;
+                }
+            }
+                
+
+            
         }
+
+
 
         /// <summary>
         /// Smoothly rotates the door towards the target rotation on every frame update.
@@ -68,6 +100,7 @@ namespace Akila.FPSFramework
         {
             // Smoothly rotate the door towards the target rotation using Lerp for a smooth transition
             pivot.rotation = Quaternion.Lerp(pivot.rotation, Quaternion.Euler(defaultRotation + targetRotation), Time.deltaTime * roughness);
+
         }
 
         /// <summary>
@@ -79,28 +112,53 @@ namespace Akila.FPSFramework
             return interactionName;
         }
 
-        /// <summary>
-        /// Handles the interaction when a player interacts with the door using the InteractionsManager.
-        /// Toggles the door state (open/close) based on its current state.
-        /// </summary>
-        /// <param name="source">The source InteractionsManager triggering the interaction.</param>
+        private bool hasKey(InteractionsManager source)
+        {
+            return source.Inventory.keys.Any(item => item.identifier == keyRequired);
+        }
+
+        private void OnKeyPickedUp(GameObject playerObj)
+        {
+            if (isLocked)
+            {
+                interactionName = "Unlock";
+            }
+        }
+
+
+        // Handles the interaction when a player interacts with the door using the InteractionsManager.
+        // Toggles the door state (open/close) based on its current state.
         public virtual void Interact(InteractionsManager source)
         {
-            // Toggle the door state (open/close)
-            isOpen = !isOpen;
 
-            if (isOpen)
+            if (!isLocked)
             {
-                // Calculate the direction from the source to the door and set the target rotation
-                Vector3 dir = (source.transform.position - transform.position).normalized;
-                targetRotation.x = -Mathf.Sign(Vector3.Dot(transform.right, dir)) * openRotation.x;
-                targetRotation.y = -Mathf.Sign(Vector3.Dot(transform.right, dir)) * openRotation.y;
-                targetRotation.z = -Mathf.Sign(Vector3.Dot(transform.right, dir)) * openRotation.z;
+                // Toggle the door state (open/close)
+                isOpen = !isOpen;
+
+                if (isOpen)
+                {
+                    // Calculate the direction from the source to the door and set the target rotation
+                    Vector3 dir = (source.transform.position - transform.position).normalized;
+                    targetRotation.x = -Mathf.Sign(Vector3.Dot(transform.right, dir)) * openRotation.x;
+                    targetRotation.y = -Mathf.Sign(Vector3.Dot(transform.right, dir)) * openRotation.y;
+                    targetRotation.z = -Mathf.Sign(Vector3.Dot(transform.right, dir)) * openRotation.z;
+                }
+                else
+                {
+                    // Reset the target rotation to zero when the door is closed
+                    targetRotation = Vector3.zero;
+                }
             }
             else
             {
-                // Reset the target rotation to zero when the door is closed
-                targetRotation = Vector3.zero;
+                if (hasKey(source))
+                {
+                    isLocked = false;
+                    interactionName = "Open";
+                }
+
+
             }
         }
 
