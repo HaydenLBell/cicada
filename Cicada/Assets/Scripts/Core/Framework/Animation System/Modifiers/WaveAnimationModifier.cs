@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 using System;
 
-namespace Akila.FPSFramework.Animation
+namespace hb.Cicada.Animation
 {
-    [AddComponentMenu("Akila/FPS Framework/Animation/Modifiers/Wave Modifier"), RequireComponent(typeof(ProceduralAnimation))]
+    [AddComponentMenu("HB/Animation/Modifiers/Wave Modifier"), RequireComponent(typeof(ProceduralAnimation))]
     public class WaveAnimationModifier : ProceduralAnimationModifier
     {
         public float speed = 1;

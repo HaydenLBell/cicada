@@ -2,7 +2,7 @@ using UnityEngine;
 using System;
 using UnityEngine.Events;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [AddComponentMenu("Akila/FPS Framework/Player/Actor")]
     [DisallowMultipleComponent()]

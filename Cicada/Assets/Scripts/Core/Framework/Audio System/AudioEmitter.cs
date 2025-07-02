@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     /// <summary>
     /// Component that controls and plays sounds based on an assigned AudioProfile.

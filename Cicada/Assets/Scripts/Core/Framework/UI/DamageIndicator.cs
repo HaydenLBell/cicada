@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/Damage Indicator")]
+    [AddComponentMenu("HB/UI/Damage Indicator")]
     [RequireComponent(typeof(CanvasGroup))]
     public class DamageIndicator : MonoBehaviour
     {

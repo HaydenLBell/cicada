@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Weapons/Throwable Events")]
+    [AddComponentMenu("HB/Weapons/Throwable Events")]
     public class ThrowableEvents : MonoBehaviour
     {
         private Throwable throwable;

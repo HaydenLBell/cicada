@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [System.Serializable]
     public class CameraShakeProfile

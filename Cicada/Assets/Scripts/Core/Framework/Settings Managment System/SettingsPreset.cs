@@ -4,7 +4,7 @@ using UnityEngine.Events;
 using UnityEngine;
 using System;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     /// <summary>
     /// Base class for all settings preset.

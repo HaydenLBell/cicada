@@ -1,9 +1,9 @@
-﻿using Akila.FPSFramework.Animation;
+﻿using hb.Cicada.Animation;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Player/Camera Manager")]
+    [AddComponentMenu("HB/Player/Camera Manager")]
     public class CameraManager : MonoBehaviour
     {
         [Header("FOV Kick")]

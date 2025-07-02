@@ -7,9 +7,9 @@ using System;
 using UnityEngine.Serialization;
 
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [CreateAssetMenu(fileName = "New Audio Profile", menuName = "Akila/FPS Framework/Audio Profile")]
+    [CreateAssetMenu(fileName = "New Audio Profile", menuName = "HB/Audio Profile")]
     public class AudioProfile : ScriptableObject
     {
         [FormerlySerializedAs("clip")]

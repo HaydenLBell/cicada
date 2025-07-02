@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Utility/MeshFade")]
+    [AddComponentMenu("HB/Utility/MeshFade")]
     public class MeshFade : MonoBehaviour
     {
         /// <summary>

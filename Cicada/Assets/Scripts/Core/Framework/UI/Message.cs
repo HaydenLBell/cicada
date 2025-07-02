@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
 
-namespace Akila.FPSFramework.UI
+namespace hb.Cicada.UI
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/Message")]
+    [AddComponentMenu("HB/UI/Message")]
     public class Message : MonoBehaviour
     {
         public TextMeshProUGUI text;

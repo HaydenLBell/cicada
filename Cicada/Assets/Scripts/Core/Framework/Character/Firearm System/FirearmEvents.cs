@@ -1,7 +1,7 @@
 using System;
 using UnityEngine.Events;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [Serializable]
     public class FirearmEvents

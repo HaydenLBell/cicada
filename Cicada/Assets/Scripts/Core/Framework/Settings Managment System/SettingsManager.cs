@@ -4,9 +4,9 @@ using System.Linq;
 using System.Reflection;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/Settings Menu/Settings Manager")]
+    [AddComponentMenu("HB/UI/Settings Menu/Settings Manager")]
     public class SettingsManager : MonoBehaviour
     {
         public bool autoApply = true;

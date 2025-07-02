@@ -8,10 +8,10 @@ using System.Linq;
 using System;
 using UnityEngine.Rendering.PostProcessing;
 
-namespace Akila.FPSFramework.Examples
+namespace hb.Cicada.Examples
 {
 
-    [CreateAssetMenu(fileName = "New Settings Preset URP", menuName = "Akila/FPS Framework/Settings System/Settings Preset URP")]
+    [CreateAssetMenu(fileName = "New Settings Preset URP", menuName = "HB/Settings System/Settings Preset URP")]
     public class SettingsPresetURP : SettingsPreset
     {
         public UniversalRenderPipelineAsset GetURPAsset()

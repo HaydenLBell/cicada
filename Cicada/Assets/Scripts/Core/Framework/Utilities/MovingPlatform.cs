@@ -6,9 +6,9 @@ using UnityEngine;
 using UnityEditor;
 #endif
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Utility/MovingPlatform")]
+    [AddComponentMenu("HB/Utility/MovingPlatform")]
     public class MovingPlatform : MonoBehaviour
     {
         public float distance;

@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     ///Class name is a shortcut for 'Akila Main Scriptable Object'
     public class AMSO : ScriptableObject

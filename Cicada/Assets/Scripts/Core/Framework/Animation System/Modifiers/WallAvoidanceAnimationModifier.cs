@@ -1,7 +1,7 @@
 
 using UnityEngine;
 
-namespace Akila.FPSFramework.Animation
+namespace hb.Cicada.Animation
 {
     public class WallAvoidanceAnimationModifier : ProceduralAnimationModifier
     {

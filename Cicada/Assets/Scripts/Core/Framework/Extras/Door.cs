@@ -1,11 +1,10 @@
-using hb.cicada;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using System.Linq;
 using UnityEngine.Events;
 
-namespace Akila.FPSFramework 
+namespace hb.Cicada 
 {
     public class Door : MonoBehaviour, IInteractable
     {

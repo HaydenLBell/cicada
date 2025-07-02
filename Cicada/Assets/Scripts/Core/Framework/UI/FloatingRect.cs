@@ -1,8 +1,8 @@
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/Floating Rect")]
+    [AddComponentMenu("HB/UI/Floating Rect")]
     public class FloatingRect : MonoBehaviour
     {
         public TargetType targetType;

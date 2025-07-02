@@ -4,9 +4,9 @@ using UnityEngine.UI;
 using UnityEngine;
 using TMPro;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Health System/UI/Health Display")]
+    [AddComponentMenu("HB/Health System/UI/Health Display")]
     public class HealthDisplay : MonoBehaviour
     {
         public bool lerp;

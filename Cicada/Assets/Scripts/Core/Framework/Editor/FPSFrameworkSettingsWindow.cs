@@ -1,10 +1,9 @@
 using UnityEngine;
 using System.Collections.Generic;
-using Akila.FPSFramework.Internal;
-using Akila.FPSFramework;
+using hb.Cicada.Internal;
 using UnityEditor;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     public class FPSFrameworkSettingsWindow : EditorWindow
     {

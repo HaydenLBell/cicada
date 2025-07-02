@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     /// <summary>
     /// A class responsible for calculating the current speed of an object based on the change in position.

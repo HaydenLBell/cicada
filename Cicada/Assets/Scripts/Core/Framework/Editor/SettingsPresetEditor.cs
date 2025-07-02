@@ -4,8 +4,8 @@ using UnityEditorInternal;
 using UnityEngine;
 using UnityEditor;
 using System.Reflection;
-
-namespace Akila.FPSFramework
+    
+namespace hb.Cicada
 {
     [CustomEditor(typeof(SettingsPreset), true)]
     public class SettingsPresetEditor : Editor

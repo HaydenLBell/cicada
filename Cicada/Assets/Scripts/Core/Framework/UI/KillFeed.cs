@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine.UI;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/Kill Feed")]
+    [AddComponentMenu("HB/UI/Kill Feed")]
     public class KillFeed : MonoBehaviour
     {
         public KillTag counter;

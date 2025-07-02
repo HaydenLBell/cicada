@@ -7,7 +7,7 @@ using UnityEngine;
 using UnityEditor;
 using TMPro;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     public static class ExtensionMethods
     {

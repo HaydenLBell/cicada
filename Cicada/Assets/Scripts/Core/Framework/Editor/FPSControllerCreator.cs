@@ -1,11 +1,11 @@
-using Akila.FPSFramework.Animation;
+using hb.Cicada.Animation;
 using TMPro;
 using UnityEditor;
 using UnityEditor.Events;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     public static class FPSControllerCreator
     {

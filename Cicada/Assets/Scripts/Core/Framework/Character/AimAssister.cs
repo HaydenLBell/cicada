@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using System.Linq;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     /// <summary>
     /// Provides aim assist by adjusting the crosshair to target enemies within a defined radius.

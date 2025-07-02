@@ -1,8 +1,7 @@
 using UnityEditor;
 using UnityEngine;
-using Akila.FPSFramework;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [CustomEditor(typeof(Pickable))]
     public class PickableEditor : Editor

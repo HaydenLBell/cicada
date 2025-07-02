@@ -5,12 +5,12 @@ using UnityEngine.SceneManagement;
 using TMPro;
 using System.Threading.Tasks;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     /// <summary>
     /// Controls the loading screen UI, showing tips during scene loading.
     /// </summary>
-    [AddComponentMenu("Akila/FPS Framework/UI/Loading Screen")]
+    [AddComponentMenu("HB/UI/Loading Screen")]
     public class LoadingScreen : MonoBehaviour
     {
         /// <summary>

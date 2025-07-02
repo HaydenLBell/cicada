@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Audio System/Audio High Pass Area")]
+    [AddComponentMenu("HB/Audio System/Audio High Pass Area")]
     [RequireComponent(typeof(AudioListener))]
     public class AudioFiltersManager : MonoBehaviour
     {

@@ -4,7 +4,7 @@ using UnityEngine;
 using System;
 using UnityEngine.Serialization;
 
-namespace Akila.FPSFramework.Animation
+namespace hb.Cicada.Animation
 {
     [Serializable]
     public class ProceduralAnimationConnection

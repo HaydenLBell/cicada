@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [CustomEditor(typeof(SprayPattern))]
     public class SprayPatternEditor : Editor

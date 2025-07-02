@@ -6,11 +6,11 @@ using UnityEngine.UI;
 using UnityEngine;
 using TMPro;
 using UnityEngine.Serialization;
-using Akila.FPSFramework.UI;
+using hb.Cicada.UI;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/Selectable Behavior")]
+    [AddComponentMenu("HB/UI/Selectable Behavior")]
     public class SelectableBehavior : Selectable, IPointerEnterHandler, IPointerExitHandler, IPointerDownHandler
     {
         public override void OnPointerEnter(PointerEventData eventData)

@@ -1,7 +1,7 @@
 using UnityEngine.Events;
 using System;
 
-namespace Akila.FPSFramework.Animation
+namespace hb.Cicada.Animation
 {
     [Serializable]
     public class ProceduralAnimationEvents

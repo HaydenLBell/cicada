@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
-using Akila.FPSFramework.UI;
+using hb.Cicada.UI;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/Get All Screen Resolution")]
+    [AddComponentMenu("HB/UI/Get All Screen Resolution")]
     public class GetAllScreenResolution : MonoBehaviour
     {
         private Dropdown dropdown;

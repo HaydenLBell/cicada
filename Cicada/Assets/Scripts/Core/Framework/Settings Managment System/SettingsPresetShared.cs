@@ -2,9 +2,9 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [CreateAssetMenu(fileName = "New Settings Preset Shared", menuName = "Akila/FPS Framework/Settings System/Settings Preset Shared")]
+    [CreateAssetMenu(fileName = "New Settings Preset Shared", menuName = "HB/Settings System/Settings Preset Shared")]
     public class SettingsPresetShared : SettingsPreset
     {
         public void SetDisplayMode(int value)

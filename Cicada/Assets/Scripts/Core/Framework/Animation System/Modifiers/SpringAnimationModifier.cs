@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine.Events;
 using UnityEngine;
 
-namespace Akila.FPSFramework.Animation
+namespace hb.Cicada.Animation
 {
-    [AddComponentMenu("Akila/FPS Framework/Animation/Modifiers/Spring Animation Modifier"), RequireComponent(typeof(ProceduralAnimation))]
+    [AddComponentMenu("HB/Animation/Modifiers/Spring Animation Modifier"), RequireComponent(typeof(ProceduralAnimation))]
     public class SpringAnimationModifier : ProceduralAnimationModifier
     {
         public float speed = 1;

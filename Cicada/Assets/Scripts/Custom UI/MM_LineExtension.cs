@@ -1,6 +1,7 @@
-namespace hb.cicada
+using UnityEngine;
+
+namespace hb.Cicada.UI
 {
-    using UnityEngine;
 
     public class MM_LineExtension : MonoBehaviour
     {

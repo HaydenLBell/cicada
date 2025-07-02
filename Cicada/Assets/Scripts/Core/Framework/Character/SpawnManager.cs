@@ -1,13 +1,13 @@
-using Akila.FPSFramework.Internal;
+using hb.Cicada.Internal;
 using System.Collections;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.Events;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Managers/Spwan Manager")]
+    [AddComponentMenu("HB/Managers/Spwan Manager")]
     public class SpawnManager : MonoBehaviour
     {
         public List<SpwanableObject> spawnableObjects = new List<SpwanableObject>();

@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Player/Character Manager")]
+    [AddComponentMenu("HB/Player/Character Manager")]
     [RequireComponent(typeof(CharacterInput))]
     public class CharacterManager : MonoBehaviour
     {

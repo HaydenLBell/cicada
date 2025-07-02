@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     public class ProcessorInitializer
     {

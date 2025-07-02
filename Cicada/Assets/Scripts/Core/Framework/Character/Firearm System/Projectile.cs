@@ -3,9 +3,9 @@ using System.Reflection;
 using UnityEngine;
 using UnityEngine.Events;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Weapons/Projectile")]
+    [AddComponentMenu("HB/Weapons/Projectile")]
     public class Projectile : MonoBehaviour
     {
         [Header("Base Settings")]

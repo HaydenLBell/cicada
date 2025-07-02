@@ -2,10 +2,10 @@ using UnityEngine.Rendering;
 using UnityEngine;
 using UnityEngine.Rendering.PostProcessing;
 
-namespace Akila.FPSFramework.Examples
+namespace hb.Cicada.Examples
 {
 
-    [CreateAssetMenu(fileName = "New Settings Preset BIRP", menuName = "Akila/FPS Framework/Settings System/Settings Preset BIRP")]
+    [CreateAssetMenu(fileName = "New Settings Preset BIRP", menuName = "HB/Settings System/Settings Preset BIRP")]
     public class SettingsPresetBIRP : SettingsPreset
     {
         public void SetMSAA(int value)

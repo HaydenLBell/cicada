@@ -1,13 +1,13 @@
-using Akila.FPSFramework.UI;
+using hb.Cicada.UI;
 using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Akila.FPSFramework.Animation
+namespace hb.Cicada.Animation
 {
-    [AddComponentMenu("Akila/FPS Framework/Animation/Procedural Animator"), DisallowMultipleComponent]
+    [AddComponentMenu("HB/Animation/Procedural Animator"), DisallowMultipleComponent]
     public class ProceduralAnimator : MonoBehaviour
     {
         public GameObject animationsHolder;

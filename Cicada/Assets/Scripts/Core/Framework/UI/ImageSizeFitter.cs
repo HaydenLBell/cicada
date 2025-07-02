@@ -5,7 +5,7 @@ using UnityEngine.UI;
 using UnityEditor;
 #endif
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [ExecuteAlways, RequireComponent(typeof(RectTransform)), AddComponentMenu("Akila/FPS Framework/UI/ImageSizeFitter")]
     public class ImageSizeFitter : MonoBehaviour

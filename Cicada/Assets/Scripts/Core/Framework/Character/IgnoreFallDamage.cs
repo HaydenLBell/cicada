@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Ignore/IgnoreFallDamage")]
+    [AddComponentMenu("HB/Ignores/IgnoreFallDamage")]
     public class IgnoreFallDamage : MonoBehaviour
     {
         private void Start()

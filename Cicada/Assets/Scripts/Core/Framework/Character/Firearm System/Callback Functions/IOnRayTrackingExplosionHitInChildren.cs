@@ -1,4 +1,4 @@
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     public interface IOnRayTrackingExplosionHitInChildren
     {

@@ -4,7 +4,7 @@ using UnityEditorInternal;
 using UnityEngine;
 using UnityEditor;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [CustomEditor(typeof(Explosive))]
     public class ExplosiveEditor : Editor

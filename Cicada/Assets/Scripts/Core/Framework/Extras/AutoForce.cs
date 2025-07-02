@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Utility/Auto Force")]
+    [AddComponentMenu("HB/Utility/Auto Force")]
     [RequireComponent(typeof(Rigidbody))]
     public class AutoForce : MonoBehaviour
     {

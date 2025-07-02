@@ -5,9 +5,9 @@ using TMPro;
 using UnityEngine.UI;
 
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [ExecuteAlways, AddComponentMenu("Akila/FPS Framework/UI/Get Name")]
+    [ExecuteAlways, AddComponentMenu("HB/UI/Get Name")]
     public class GetName : MonoBehaviour
     {
         public Transform target;

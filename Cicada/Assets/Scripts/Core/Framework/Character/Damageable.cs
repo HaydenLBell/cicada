@@ -4,9 +4,9 @@ using UnityEngine.Events;
 using UnityEngine;
 using System;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Health System/Damageable")]
+    [AddComponentMenu("HB/Health System/Damageable")]
     public class Damageable : MonoBehaviour, IDamageable
     {
         public HealthType type = HealthType.Other;

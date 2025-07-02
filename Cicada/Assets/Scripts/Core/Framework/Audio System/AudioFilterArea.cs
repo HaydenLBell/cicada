@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework.AudioManagement
+namespace hb.Cicada.AudioManagement
 {
-    [AddComponentMenu("Akila/FPS Framework/Audio System/Audio Filter Area")]
+    [AddComponentMenu("Hayden/FPS Framework/Audio System/Audio Filter Area")]
     public class AudioFilterArea : MonoBehaviour
     {
         CharacterManager characterManager;
@@ -14,13 +14,13 @@ namespace Akila.FPSFramework.AudioManagement
             if (collider.TryGetComponent<CharacterManager>(out CharacterManager characterManager))
             {
                 this.characterManager = characterManager;
-                OnAreaEntered(characterManager, FindObjectOfType<AudioFiltersManager>());
+                OnAreaEntered(characterManager, FindFirstObjectByType<AudioFiltersManager>());
             }
         }
 
         private void OnTriggerExit(Collider collider)
         {
-            if (characterManager) OnAreaExited(characterManager, FindObjectOfType<AudioFiltersManager>());
+            if (characterManager) OnAreaExited(characterManager, FindFirstObjectByType<AudioFiltersManager>());
             characterManager = null;
         }
 

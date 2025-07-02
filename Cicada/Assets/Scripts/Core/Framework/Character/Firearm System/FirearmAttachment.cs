@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [RequireComponent(typeof(Attachment)), AddComponentMenu("")]
     public class FirearmAttachment : MonoBehaviour

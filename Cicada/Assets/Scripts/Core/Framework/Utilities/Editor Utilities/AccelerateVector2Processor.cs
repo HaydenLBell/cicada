@@ -2,8 +2,8 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Layouts;
 
-namespace Akila.FPSFramework
-{
+namespace hb.Cicada
+{   
     [System.Serializable]
     [InputControlLayout]
     public class AccelerateVector2Processor : InputProcessor<Vector2>

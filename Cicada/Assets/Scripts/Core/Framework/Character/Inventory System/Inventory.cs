@@ -4,7 +4,7 @@ using System.Linq;
 using System;
 using System.Reflection;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     public class Inventory : MonoBehaviour, IInventory
     {

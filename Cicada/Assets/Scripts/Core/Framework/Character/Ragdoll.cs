@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Player/Ragdoll")]
+    [AddComponentMenu("HB/Player/Ragdoll")]
     public class Ragdoll : MonoBehaviour
     {
         public Rigidbody[] rigidbodies { get; set; }

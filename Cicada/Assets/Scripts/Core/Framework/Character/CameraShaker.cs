@@ -2,9 +2,9 @@ using UnityEngine;
 using System.Collections.Generic;
 
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Player/Camera Shaker")]
+    [AddComponentMenu("HB/Player/Camera Shaker")]
     public class CameraShaker : MonoBehaviour
     {
         public Vector3 position = new Vector3(0, 0f, 0f);

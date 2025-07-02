@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEditor;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [CustomEditor(typeof(Firearm))]
     public class FirearmEditor : Editor

@@ -4,10 +4,10 @@ using UnityEngine;
 using TMPro;
 using UnityEngine.Events;
 
-namespace Akila.FPSFramework.UI
+namespace hb.Cicada.UI
 {
     [ExecuteAlways]
-    [AddComponentMenu("Akila/FPS Framework/UI/Carousel Selector")]
+    [AddComponentMenu("HB/UI/Carousel Selector")]
     public class CarouselSelector : MonoBehaviour
     {
         public List<string> options = new List<string>();

@@ -4,12 +4,12 @@ using UnityEngine.UI;
 using System.Reflection;
 using UnityEngine;
 using System;
-using Akila.FPSFramework.UI;
+using hb.Cicada.UI;
 using System.Linq;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/Settings Menu/Setting Applier")]
+    [AddComponentMenu("HB/UI/Settings Menu/Setting Applier")]
     public class SettingApplier : MonoBehaviour
     {
         public string path = "Section/Option";

@@ -5,7 +5,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 
-namespace Akila.FPSFramework.UI
+namespace hb.Cicada.UI
 {
     /// <summary>
     /// Represents a tab UI element that can be highlighted and selected. Provides visual feedback for different states.

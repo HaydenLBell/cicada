@@ -2,14 +2,14 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     /// <summary>
     /// A component for managing a laser sight attachment in an FPS game.
     /// Toggles the laser on/off and manages its behavior, including raycasting
     /// to determine hit points and drawing the laser beam.
     /// </summary>
-    [AddComponentMenu("Akila/FPS Framework/Weapons/Attachments/Laser Sight")]
+    [AddComponentMenu("HB/Weapons/Attachments/Laser Sight")]
     public class LaserSight : MonoBehaviour
     {
         /// <summary>

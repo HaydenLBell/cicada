@@ -4,9 +4,9 @@ using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
 
-namespace Akila.FPSFramework.UI
+namespace hb.Cicada.UI
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/Slider To TMPro")]
+    [AddComponentMenu("HB/UI/Slider To TMPro")]
     [RequireComponent(typeof(Slider)), ExecuteAlways]
     public class SliderToTMPro : MonoBehaviour
     {

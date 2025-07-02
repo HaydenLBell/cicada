@@ -4,9 +4,9 @@ using UnityEngine.InputSystem;
 using UnityEngine;
 using System;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Player/Character Input")]
+    [AddComponentMenu("HB/Player/Character Input")]
     public class CharacterInput : MonoBehaviour
     {
         public bool toggleAim = false;

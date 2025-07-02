@@ -1,7 +1,7 @@
 using UnityEditor;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
 #if UNITY_EDITOR
     [InitializeOnLoad]

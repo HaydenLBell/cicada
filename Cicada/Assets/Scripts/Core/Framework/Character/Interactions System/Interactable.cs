@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine.Events;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Player/Interactable")]
+    [AddComponentMenu("HB/Player/Interactable")]
     public class Interactable : MonoBehaviour, IInteractable
     {
         public string interactionName = "Interact";

@@ -2,9 +2,9 @@ using System.Collections.Generic;
 using UnityEngine.InputSystem;
 using UnityEngine;
 using System.Linq;
-namespace Akila.FPSFramework.Animation
+namespace hb.Cicada.Animation
 {
-    [AddComponentMenu("Akila/FPS Framework/Animation/Procedural Animation")]
+    [AddComponentMenu("HB/Animation/Procedural Animation")]
     public class ProceduralAnimation : MonoBehaviour
     {
         [Header("BASE"), Space]

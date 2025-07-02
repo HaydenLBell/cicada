@@ -6,7 +6,7 @@ using UnityEngine.UI;
 using System.Reflection;
 
 
-namespace Akila.FPSFramework.Internal
+namespace hb.Cicada.Internal
 {
 #if UNITY_EDITOR
     public static class FPSFrameworkEditor
@@ -24,7 +24,7 @@ namespace Akila.FPSFramework.Internal
             // 2. If no Canvas is found in selection, search the scene
             if (!canvas)
             {
-                canvas = GameObject.FindObjectOfType<Canvas>();
+                canvas = GameObject.FindFirstObjectByType<Canvas>();
             }
 
             // 3. If no Canvas exists in the scene, create one
@@ -60,7 +60,7 @@ namespace Akila.FPSFramework.Internal
 
         public static void EnsureEventSystemExists()
         {
-            if (!GameObject.FindObjectOfType<EventSystem>())
+            if (!GameObject.FindAnyObjectByType<EventSystem>())
             {
                 // Create a new EventSystem GameObject if none exists
                 GameObject eventSystemObject = new GameObject("EventSystem");

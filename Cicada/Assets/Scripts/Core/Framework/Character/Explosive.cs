@@ -4,11 +4,11 @@ using UnityEngine.Events;
 using UnityEngine;
 using UnityEngine.UIElements;
 using System;
-using Akila.FPSFramework.Internal;
+using hb.Cicada.Internal;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Weapons/Explosive")]
+    [AddComponentMenu("HB/Weapons/Explosive")]
     [RequireComponent(typeof(Rigidbody))]
     public class Explosive : MonoBehaviour, IDamageable, IOnHit
     {

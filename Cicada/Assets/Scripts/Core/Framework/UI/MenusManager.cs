@@ -3,12 +3,12 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace Akila.FPSFramework.UI
+namespace hb.Cicada.UI
 {
     /// <summary>
     /// Manages multiple menus in the FPS Framework, providing functionality to open, close, and manage menu states.
     /// </summary>
-    [AddComponentMenu("Akila/FPS Framework/UI/Menus Manager")]
+    [AddComponentMenu("HB/UI/Menus Manager")]
     public class MenusManager : MonoBehaviour
     {
         /// <summary>

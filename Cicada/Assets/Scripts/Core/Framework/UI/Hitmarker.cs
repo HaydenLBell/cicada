@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine.UI;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/Hitmarker")]
+    [AddComponentMenu("HB/UI/Hitmarker")]
     public class Hitmarker : MonoBehaviour
     {
         public float fadeSpeed = 10;

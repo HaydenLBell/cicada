@@ -6,9 +6,9 @@ using TMPro;
 using System;
 using System.Reflection;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Player/Interactions Manager")]
+    [AddComponentMenu("HB/Player/Interactions Manager")]
     public class InteractionsManager : MonoBehaviour
     {
         [Tooltip("The allowed range for any interaction")]

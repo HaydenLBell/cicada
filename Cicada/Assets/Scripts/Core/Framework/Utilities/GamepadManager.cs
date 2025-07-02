@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine.InputSystem;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Managers/Gamepad Manager")]
+    [AddComponentMenu("HB/Managers/Gamepad Manager")]
     public class GamepadManager : MonoBehaviour
     {
         public static GamepadManager Instance { get; private set; }

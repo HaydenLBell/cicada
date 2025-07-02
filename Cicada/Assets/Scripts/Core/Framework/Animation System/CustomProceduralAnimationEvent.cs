@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine.Events;
 using UnityEngine;
 
-namespace Akila.FPSFramework.Animation
+namespace hb.Cicada.Animation
 {
     [System.Serializable]
     public class CustomProceduralAnimationEvent

@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine.Rendering;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/UI Mananger")]
+    [AddComponentMenu("HB/UI/UI Mananger")]
     public class UIManager : MonoBehaviour
     {
         public static UIManager Instance;

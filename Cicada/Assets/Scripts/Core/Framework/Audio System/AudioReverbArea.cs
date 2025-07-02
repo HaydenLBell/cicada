@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Audio;
 
-namespace Akila.FPSFramework.AudioManagement
+namespace hb.Cicada.AudioManagement
 {
-    [AddComponentMenu("Akila/FPS Framework/Audio System/Audio Reverb Area")]
+    [AddComponentMenu("HB/Audio System/Audio Reverb Area")]
     public class AudioReverbArea : AudioFilterArea
     {
         public AudioReverbPreset preset;

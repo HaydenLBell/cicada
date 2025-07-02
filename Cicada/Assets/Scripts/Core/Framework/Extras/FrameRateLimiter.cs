@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Utility/FrameRateLimiter")]
+    [AddComponentMenu("HB/Utility/FrameRateLimiter")]
     public class FrameRateLimiter : MonoBehaviour
     {
         public int frameRate = 60;

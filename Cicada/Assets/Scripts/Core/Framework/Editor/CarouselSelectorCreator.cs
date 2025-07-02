@@ -3,10 +3,10 @@ using System.Collections.Generic;
 using UnityEngine.UI;
 using UnityEditor;
 using UnityEngine;
-using Akila.FPSFramework.UI;
+using hb.Cicada.UI;
 using TMPro;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     public class CarouselSelectorCreator : MonoBehaviour
     {

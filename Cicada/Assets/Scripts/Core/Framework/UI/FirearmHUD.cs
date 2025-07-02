@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Weapons/Firearm HUD")]
+    [AddComponentMenu("HB/Weapons/Firearm HUD")]
     public class FirearmHUD : MonoBehaviour
     {
         [Header("Text")]

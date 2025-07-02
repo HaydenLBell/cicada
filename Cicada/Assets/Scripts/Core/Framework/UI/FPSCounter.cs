@@ -3,9 +3,9 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-namespace Akila.FPSFramework.UI
+namespace hb.Cicada.UI
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/FPS Counter")]
+    [AddComponentMenu("HB/UI/FPS Counter")]
     public class FPSCounter : MonoBehaviour
     {
         public float updateInterval = 10;

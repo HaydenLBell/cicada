@@ -1,12 +1,12 @@
 using UnityEngine;
 
-namespace Akila.FPSFramework.UI
+namespace hb.Cicada.UI
 {
     /// <summary>
     /// Represents a Pause Menu in the FPS Framework. 
     /// Handles pausing and unpausing the game and updating the UI accordingly.
     /// </summary>
-    [AddComponentMenu("Akila/FPS Framework/UI/Pause Menu")]
+    [AddComponentMenu("HB/UI/Pause Menu")]
     public class PauseMenu : Menu
     {
         /// <summary>

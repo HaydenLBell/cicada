@@ -4,9 +4,9 @@ using System.Linq;
 using UnityEngine;
 
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Managers/Game Manager")]
+    [AddComponentMenu("HB/Managers/Game Manager")]
     public class GameManager : MonoBehaviour
     {
         public static GameManager instance;

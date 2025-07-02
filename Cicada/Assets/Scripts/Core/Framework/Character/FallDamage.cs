@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework.Experimental
+namespace hb.Cicada.Experimental
 {
-    [AddComponentMenu("Akila/FPS Framework/Player/Fall Damage")]
+    [AddComponentMenu("HB/Player/Fall Damage")]
     [RequireComponent(typeof(CharacterController), typeof(Actor), typeof(Damageable))]
     public class FallDamage : MonoBehaviour
     {

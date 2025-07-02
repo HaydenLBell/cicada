@@ -4,12 +4,12 @@ using UnityEngine;
 
 using UnityEditor;
 using UnityEngine.UI;
-using Akila.FPSFramework.UI;
+using hb.Cicada.UI;
 using TMPro;
-using Akila.FPSFramework.Animation;
+using hb.Cicada.Animation;
 using UnityEditor.Events;
 
-namespace Akila.FPSFramework.Internal
+namespace hb.Cicada.Internal
 {
 
     public static class FPSFrameworkWizards

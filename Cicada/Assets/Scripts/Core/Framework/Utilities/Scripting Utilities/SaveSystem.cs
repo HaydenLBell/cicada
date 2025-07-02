@@ -7,7 +7,7 @@ using Newtonsoft.Json;
 using UnityEditor;
 #endif
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     /// <summary>
     /// A flexible save system for JSON-based file management.

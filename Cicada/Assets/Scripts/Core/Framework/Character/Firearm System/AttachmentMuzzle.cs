@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [AddComponentMenu("Akila/FPS Framework/Weapons/Attachments/Muzzle")]
     public class AttachmentMuzzle : FirearmAttachment

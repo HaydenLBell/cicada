@@ -2,12 +2,12 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     /// <summary>
     /// Component that destroys the GameObject it's attached to after a specified delay.
     /// </summary>
-    [AddComponentMenu("Akila/FPS Framework/Utility/Destroyer")]
+    [AddComponentMenu("HB/Utility/Destroyer")]
     public class Destroyer : MonoBehaviour
     {
         /// <summary>

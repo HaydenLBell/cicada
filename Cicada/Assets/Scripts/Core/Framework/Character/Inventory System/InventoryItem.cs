@@ -1,4 +1,4 @@
-﻿using Akila.FPSFramework.Animation;
+﻿using hb.Cicada.Animation;
 using System;
 using System.Collections.Generic;
 using UnityEngine;
@@ -8,7 +8,7 @@ using UnityEditor;
 using UnityEditor.Events;
 #endif
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     /// <summary>
     /// Base class for all item that can be held by the player or the bot.

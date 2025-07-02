@@ -4,9 +4,9 @@ using UnityEngine.Events;
 using UnityEngine;
 using UnityEngine.Serialization;
 
-namespace Akila.FPSFramework.Animation
+namespace hb.Cicada.Animation
 {
-    [AddComponentMenu("Akila/FPS Framework/Animation/Modifiers/Kick Animation Modifier")]
+    [AddComponentMenu("HB/Animation/Modifiers/Kick Animation Modifier")]
     public class KickAnimationModifier : ProceduralAnimationModifier
     {
         public UpdateMode UpdateMode = UpdateMode.FixedUpdate;

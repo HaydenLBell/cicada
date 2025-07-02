@@ -2,11 +2,11 @@ using System.Collections.Generic;
 using UnityEngine.InputSystem;
 using UnityEngine;
 using UnityEngine.Events;
-using Akila.FPSFramework.Internal;
+using hb.Cicada.Internal;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Player/First Person Controller")]
+    [AddComponentMenu("HB/Player/First Person Controller")]
     [RequireComponent(typeof(CharacterManager))]
     [RequireComponent(typeof(CharacterController), typeof(CharacterInput))]
     public class FirstPersonController : MonoBehaviour, ICharacterController

@@ -2,10 +2,10 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [ExecuteAlways]
-    [AddComponentMenu("Akila/FPS Framework/Utility/Copy Transform")]
+    [AddComponentMenu("HB/Utility/Copy Transform")]
     public class CopyTransform : MonoBehaviour
     {
         public UpdateMode updateMode;

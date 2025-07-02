@@ -5,9 +5,9 @@ using UnityEngine;
 using System.Threading.Tasks;
 using System;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Weapons/Throwable")]
+    [AddComponentMenu("HB/Weapons/Throwable")]
     [RequireComponent(typeof(ItemInput))]
     public class Throwable : InventoryItem
     {

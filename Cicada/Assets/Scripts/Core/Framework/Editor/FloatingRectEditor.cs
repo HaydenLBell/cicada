@@ -2,7 +2,7 @@
 using UnityEngine;
 using UnityEditor;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [CustomEditor(typeof(FloatingRect))]
     public class FloatingRectEditor : Editor

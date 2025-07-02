@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEditor;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [CustomEditor(typeof(Actor))]
+    [CustomEditor(typeof(Actor))]   
     public class ActorEditor : Editor
     {
         public override void OnInspectorGUI()

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Akila.FPSFramework.UI
+namespace hb.Cicada.UI
 {
     /// <summary>
     /// Manages the states of multiple tabs in a tab-based UI system.

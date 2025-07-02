@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework.Animation
+namespace hb.Cicada.Animation
 {
     [RequireComponent(typeof(ProceduralAnimation)), AddComponentMenu("")]
     public class ProceduralAnimationModifier : MonoBehaviour

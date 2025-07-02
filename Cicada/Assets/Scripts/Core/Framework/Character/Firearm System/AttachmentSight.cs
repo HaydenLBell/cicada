@@ -1,7 +1,7 @@
-using Akila.FPSFramework.Animation;
+using hb.Cicada.Animation;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     /// <summary>
     /// Manages a sight attachment for firearms, supporting multiple aim presets (multi-sight functionality).

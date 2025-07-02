@@ -2,12 +2,10 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    /// <summary>
-    /// Manages firearm attachments, such as sights, muzzles, and stocks, and their effects on weapon performance.
-    /// </summary>
-    [AddComponentMenu("Akila/FPS Framework/Weapons/Attachments/Firearm Attachments Manager")]
+    // Manages firearm attachments, such as sights, muzzles, and stocks, and their effects on weapon performance.
+    [AddComponentMenu("Hayden/FPS Framework/Weapons/Attachments/Firearm Attachments Manager")]
     public class FirearmAttachmentsManager : MonoBehaviour
     {
         /// <summary>

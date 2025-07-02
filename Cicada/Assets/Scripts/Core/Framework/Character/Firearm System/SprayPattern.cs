@@ -1,8 +1,8 @@
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [CreateAssetMenu(fileName = "New Spray Pattern", menuName = "Akila/FPS Framework/Weapons/Spray Pattern")]
+    [CreateAssetMenu(fileName = "New Spray Pattern", menuName = "HB/Weapons/Spray Pattern")]
     public class SprayPattern : ScriptableObject
     {
         // Maximum spread amount

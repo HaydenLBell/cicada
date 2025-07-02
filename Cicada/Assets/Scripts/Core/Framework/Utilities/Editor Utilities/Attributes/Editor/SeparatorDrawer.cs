@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEditor;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [CustomPropertyDrawer(typeof(SeparatorAttribute))]
     public class SeparatorDrawer : DecoratorDrawer

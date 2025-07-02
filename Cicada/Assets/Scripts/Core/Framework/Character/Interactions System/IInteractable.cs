@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     /// <summary>
     /// Interface for objects that can be interacted with in the FPS framework.

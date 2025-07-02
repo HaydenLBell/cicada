@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework.UI
+namespace hb.Cicada.UI
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/Message Manager")]
+    [AddComponentMenu("HB/UI/Message Manager")]
     public class MessageManager : MonoBehaviour
     {
         public Message message;

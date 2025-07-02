@@ -1,6 +1,6 @@
 using System;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [Serializable]
     public class DefaultValueType

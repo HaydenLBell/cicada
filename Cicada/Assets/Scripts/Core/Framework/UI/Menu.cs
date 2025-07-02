@@ -1,13 +1,13 @@
 using UnityEngine;
 using UnityEngine.Events;
 
-namespace Akila.FPSFramework.UI
+namespace hb.Cicada.UI
 {
     /// <summary>
     /// Represents a menu within the FPS Framework.
     /// Handles visibility, fade transitions, and interaction with the parent <see cref="MenusManager"/>.
     /// </summary>
-    [AddComponentMenu("Akila/FPS Framework/UI/Menu")]
+    [AddComponentMenu("HB/UI/Menu")]
     [RequireComponent(typeof(CanvasGroup))]
     public class Menu : MonoBehaviour
     {

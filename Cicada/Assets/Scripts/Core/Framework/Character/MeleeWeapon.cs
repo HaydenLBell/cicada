@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Weapons/Melee Weapon")]
+    [AddComponentMenu("HB/Weapons/Melee Weapon")]
     public class MeleeWeapon : InventoryItem
     {
         public float range = 2;

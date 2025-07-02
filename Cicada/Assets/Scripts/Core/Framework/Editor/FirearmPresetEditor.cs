@@ -1,4 +1,3 @@
-using Akila.FPSFramework;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEditor;
@@ -6,7 +5,7 @@ using UnityEditorInternal;
 using UnityEngine;
 using static UnityEngine.GraphicsBuffer;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     [CustomEditor(typeof(FirearmPreset))]
     public class FirearmPresetEditor : Editor

@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework.AudioManagement
+namespace hb.Cicada.AudioManagement
 {
-    [AddComponentMenu("Akila/FPS Framework/Audio System/Audio High Pass Area")]
+    [AddComponentMenu("HB/Audio System/Audio High Pass Area")]
     public class AudioHighPassArea : AudioFilterArea
     {
         public float cutoffFrequency = 10;

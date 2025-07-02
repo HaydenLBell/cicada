@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Serialization;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [CreateAssetMenu(menuName = "Akila/FPS Framework/Inventory Collectable Identifier", fileName = "New Inventory Collectable Identifier")]
+    [CreateAssetMenu(menuName = "Hayden/FPS Framework/Inventory Collectable Identifier", fileName = "New Inventory Collectable Identifier")]
     public class InventoryCollectableIdentifier : ScriptableObject
     {
         public string displayName = "Default Collectable";

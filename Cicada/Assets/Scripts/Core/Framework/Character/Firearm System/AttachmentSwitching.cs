@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework.Examples
+namespace hb.Cicada.Examples
 {
-    [AddComponentMenu("Akila/FPS Framework/Examples/Attachments Switching")]
+    [AddComponentMenu("Hayden/FPS Framework/Examples/Attachments Switching")]
     public class AttachmentSwitching : MonoBehaviour
     {
         public static AttachmentSwitching Instance;

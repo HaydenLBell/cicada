@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Weapons/Weapon Events")]
+    [AddComponentMenu("HB/Weapons/Weapon Events")]
     /// <summary>
     /// This class is meant to have functions that you can call via animation event
     /// </summary>

@@ -1,12 +1,12 @@
-using Akila.FPSFramework.Animation;
-using Akila.FPSFramework.Internal;
+using hb.Cicada.Animation;
+using hb.Cicada.Internal;
 using System;
 using UnityEngine;
 using static UnityEngine.ParticleSystem;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Weapone/Firearm")]
+    [AddComponentMenu("HB/Weapone/Firearm")]
     [RequireComponent(typeof(FirearmAttachmentsManager))]
     public class Firearm : InventoryItem
     {

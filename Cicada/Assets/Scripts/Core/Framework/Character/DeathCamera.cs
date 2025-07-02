@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Player/Death Camera")]
+    [AddComponentMenu("HB/Player/Death Camera")]
     [RequireComponent(typeof(Camera), typeof(AudioListener))]
     public class DeathCamera : MonoBehaviour
     {

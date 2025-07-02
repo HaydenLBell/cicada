@@ -5,9 +5,9 @@ using System;
 using static UnityEngine.InputSystem.LowLevel.InputStateHistory;
 using UnityEngine.Serialization;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [CreateAssetMenu(fileName = "New Firearm", menuName = "Akila/FPS Framework/Weapons/Firearm Data")]
+    [CreateAssetMenu(fileName = "New Firearm", menuName = "Hayden/FPS Framework/Weapons/Firearm Data")]
     public class FirearmPreset : ScriptableObject
     {
         //Basics

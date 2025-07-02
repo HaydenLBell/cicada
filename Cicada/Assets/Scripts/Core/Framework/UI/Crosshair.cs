@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine.UI;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/Crosshair"), RequireComponent(typeof(CanvasGroup))]
+    [AddComponentMenu("HB/UI/Crosshair"), RequireComponent(typeof(CanvasGroup))]
 
     public class Crosshair : MonoBehaviour
     {

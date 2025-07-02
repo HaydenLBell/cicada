@@ -2,9 +2,9 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.Events;
-using Akila.FPSFramework.Internal;
+using hb.Cicada.Internal;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     public class Pickable : Item, IInteractable
     {

@@ -4,9 +4,9 @@ using UnityEngine.UI;
 using UnityEngine;
 using TMPro;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/UI/Kill Tag")]
+    [AddComponentMenu("HB/UI/Kill Tag")]
     public class KillTag : MonoBehaviour
     {
         public KillFeedTagType type;

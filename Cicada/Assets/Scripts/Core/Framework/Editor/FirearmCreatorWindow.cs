@@ -1,10 +1,10 @@
 
-using Akila.FPSFramework.Internal;
+using hb.Cicada.Internal;
 using UnityEditor;
 using UnityEditor.Presets;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
     public class FirearmCreatorWindow : EditorWindow
     {

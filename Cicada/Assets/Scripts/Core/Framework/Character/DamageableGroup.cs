@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Akila.FPSFramework
+namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Health System/Damageable Group")]
+    [AddComponentMenu("HB/Health System/Damageable Group")]
     public class DamageableGroup : MonoBehaviour, IDamageableGroup
     {
         public HumanBodyBones bone;
