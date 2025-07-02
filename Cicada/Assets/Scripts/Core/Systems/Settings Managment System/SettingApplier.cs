@@ -278,7 +278,8 @@ namespace hb.Cicada
 
         public void ApplyAll()
         {
-            foreach(SettingApplier applier in FindObjectsOfType<SettingApplier>(true))
+            //foreach(SettingApplier applier in FindObjectsOfType<SettingApplier>(true))
+            foreach (SettingApplier applier in FindObjectsOfType<SettingApplier>(true))
             {
                 if (applier.toggle)
                 {

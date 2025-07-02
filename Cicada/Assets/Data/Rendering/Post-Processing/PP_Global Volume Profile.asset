@@ -345,10 +345,10 @@ MonoBehaviour:
   active: 1
   shadows:
     m_OverrideState: 1
-    m_Value: {r: 0.4740566, g: 0.47851387, b: 0.5, a: 1}
+    m_Value: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   highlights:
     m_OverrideState: 1
-    m_Value: {r: 0.5754717, g: 0.57147914, b: 0.5510413, a: 1}
+    m_Value: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   balance:
     m_OverrideState: 1
     m_Value: 0
@@ -373,7 +373,7 @@ MonoBehaviour:
     m_Value: 15
   colorFilter:
     m_OverrideState: 1
-    m_Value: {r: 1, g: 0.9148614, b: 0.7971698, a: 1}
+    m_Value: {r: 1, g: 0.9104098, b: 0.7254902, a: 1}
   hueShift:
     m_OverrideState: 1
     m_Value: 0
@@ -447,10 +447,10 @@ MonoBehaviour:
     m_Value: {x: 0.5, y: 0.5}
   intensity:
     m_OverrideState: 1
-    m_Value: 1
+    m_Value: 0
   smoothness:
     m_OverrideState: 1
-    m_Value: 0.284
+    m_Value: 0.2
   rounded:
     m_OverrideState: 1
     m_Value: 0
@@ -574,7 +574,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d7fd9488000d3734a9e00ee676215985, type: 3}
-  m_Name: Global Volume Profile
+  m_Name: PP_Global Volume Profile
   m_EditorClassIdentifier: 
   components:
   - {fileID: -1854533838693415714}
@@ -722,7 +722,7 @@ MonoBehaviour:
   active: 1
   mode:
     m_OverrideState: 1
-    m_Value: 2
+    m_Value: 0
   neutralHDRRangeReductionMode:
     m_OverrideState: 1
     m_Value: 2

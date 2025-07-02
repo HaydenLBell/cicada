@@ -4,7 +4,7 @@ using UnityEngine.Events;
 
 namespace hb.Cicada
 {
-    [AddComponentMenu("Akila/FPS Framework/Player/Actor")]
+    [AddComponentMenu("HB/Player/Actor")]
     [DisallowMultipleComponent()]
     public class Actor : MonoBehaviour
     {
