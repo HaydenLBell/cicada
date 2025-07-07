@@ -60,6 +60,15 @@
                     "initialStateCheck": false
                 },
                 {
+                    "name": "ActivateNVG",
+                    "type": "Button",
+                    "id": "2f362204-b78d-4443-8ec5-8aa724d935c5",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
                     "name": "Intract",
                     "type": "Button",
                     "id": "affc001e-e802-441c-9d19-01b0dade36d1",
@@ -299,6 +308,28 @@
                     "processors": "",
                     "groups": "Gamepad",
                     "action": "Crouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "87408539-710d-48ca-9a8a-9a8543c2e594",
+                    "path": "<Keyboard>/v",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Keyboard&Mouse",
+                    "action": "ActivateNVG",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b09a0409-379e-4ebd-9876-35b34efa65dc",
+                    "path": "<Gamepad>/dpad/down",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Gamepad",
+                    "action": "ActivateNVG",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },

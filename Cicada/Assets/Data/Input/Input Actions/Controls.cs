@@ -148,6 +148,15 @@ namespace hb.Cicada
                     ""initialStateCheck"": false
                 },
                 {
+                    ""name"": ""ActivateNVG"",
+                    ""type"": ""Button"",
+                    ""id"": ""2f362204-b78d-4443-8ec5-8aa724d935c5"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
                     ""name"": ""Intract"",
                     ""type"": ""Button"",
                     ""id"": ""affc001e-e802-441c-9d19-01b0dade36d1"",
@@ -387,6 +396,28 @@ namespace hb.Cicada
                     ""processors"": """",
                     ""groups"": ""Gamepad"",
                     ""action"": ""Crouch"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""87408539-710d-48ca-9a8a-9a8543c2e594"",
+                    ""path"": ""<Keyboard>/v"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""Keyboard&Mouse"",
+                    ""action"": ""ActivateNVG"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""b09a0409-379e-4ebd-9876-35b34efa65dc"",
+                    ""path"": ""<Gamepad>/dpad/down"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""Gamepad"",
+                    ""action"": ""ActivateNVG"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -1594,6 +1625,7 @@ namespace hb.Cicada
             m_Player_Sprint = m_Player.FindAction("Sprint", throwIfNotFound: true);
             m_Player_TacticalSprint = m_Player.FindAction("Tactical Sprint", throwIfNotFound: true);
             m_Player_Crouch = m_Player.FindAction("Crouch", throwIfNotFound: true);
+            m_Player_ActivateNVG = m_Player.FindAction("ActivateNVG", throwIfNotFound: true);
             m_Player_Intract = m_Player.FindAction("Intract", throwIfNotFound: true);
             m_Player_Pickup = m_Player.FindAction("Pickup", throwIfNotFound: true);
             m_Player_SwitchItem = m_Player.FindAction("Switch Item", throwIfNotFound: true);
@@ -1725,6 +1757,7 @@ namespace hb.Cicada
         private readonly InputAction m_Player_Sprint;
         private readonly InputAction m_Player_TacticalSprint;
         private readonly InputAction m_Player_Crouch;
+        private readonly InputAction m_Player_ActivateNVG;
         private readonly InputAction m_Player_Intract;
         private readonly InputAction m_Player_Pickup;
         private readonly InputAction m_Player_SwitchItem;
@@ -1777,6 +1810,10 @@ namespace hb.Cicada
             /// Provides access to the underlying input action "Player/Crouch".
             /// </summary>
             public InputAction @Crouch => m_Wrapper.m_Player_Crouch;
+            /// <summary>
+            /// Provides access to the underlying input action "Player/ActivateNVG".
+            /// </summary>
+            public InputAction @ActivateNVG => m_Wrapper.m_Player_ActivateNVG;
             /// <summary>
             /// Provides access to the underlying input action "Player/Intract".
             /// </summary>
@@ -1889,6 +1926,9 @@ namespace hb.Cicada
                 @Crouch.started += instance.OnCrouch;
                 @Crouch.performed += instance.OnCrouch;
                 @Crouch.canceled += instance.OnCrouch;
+                @ActivateNVG.started += instance.OnActivateNVG;
+                @ActivateNVG.performed += instance.OnActivateNVG;
+                @ActivateNVG.canceled += instance.OnActivateNVG;
                 @Intract.started += instance.OnIntract;
                 @Intract.performed += instance.OnIntract;
                 @Intract.canceled += instance.OnIntract;
@@ -1969,6 +2009,9 @@ namespace hb.Cicada
                 @Crouch.started -= instance.OnCrouch;
                 @Crouch.performed -= instance.OnCrouch;
                 @Crouch.canceled -= instance.OnCrouch;
+                @ActivateNVG.started -= instance.OnActivateNVG;
+                @ActivateNVG.performed -= instance.OnActivateNVG;
+                @ActivateNVG.canceled -= instance.OnActivateNVG;
                 @Intract.started -= instance.OnIntract;
                 @Intract.performed -= instance.OnIntract;
                 @Intract.canceled -= instance.OnIntract;
@@ -2631,6 +2674,13 @@ namespace hb.Cicada
             /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
             /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
             void OnCrouch(InputAction.CallbackContext context);
+            /// <summary>
+            /// Method invoked when associated input action "ActivateNVG" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+            /// </summary>
+            /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+            /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+            /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+            void OnActivateNVG(InputAction.CallbackContext context);
             /// <summary>
             /// Method invoked when associated input action "Intract" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
             /// </summary>

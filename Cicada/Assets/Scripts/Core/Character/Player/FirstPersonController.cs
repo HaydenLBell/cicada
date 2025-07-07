@@ -51,6 +51,8 @@ namespace hb.Cicada
         [Tooltip("Camera offset from the player.")]
         public Vector3 offset = new Vector3(0, -0.05f, 0);
 
+        [SerializeField] private GameObject nvgPostProcessing;
+
         [Tooltip("Locks and reset cursor on start")]
         public bool lockCursor = true;
         public bool globalOrientation = false;
@@ -73,6 +75,7 @@ namespace hb.Cicada
         public AudioProfile jumpSFX;
         [Tooltip("(optional) Sound of landing.")]
         public AudioProfile landSFX;
+        [SerializeField] private AudioProfile activateNightVisionSFX;
 
         public CollisionFlags CollisionFlags { get; set; }
         public CharacterController controller { get; set; }
@@ -127,13 +130,17 @@ namespace hb.Cicada
         public List<Audio> footStepsAudio = new List<Audio>();
         public Audio jumpAudio;
         public Audio landAudio;
+        public Audio activateNightVisionAudio;
 
         [Space]
         public UnityEvent<int> onStep = new UnityEvent<int>();
         public UnityEvent onJump = new UnityEvent();
         public UnityEvent onLand = new UnityEvent();
+        public UnityEvent onNVG = new UnityEvent();
 
         public bool isCrouching { get; set; }
+
+        public bool isNightVisionActive { get; set; }
 
         public bool isActive { get; protected set; } = true;
 
@@ -200,6 +207,12 @@ namespace hb.Cicada
             {
                 landAudio = new Audio();
                 landAudio.Setup(this, landSFX);
+            }
+
+            if (activateNightVisionSFX)
+            {
+                activateNightVisionAudio = new Audio();
+                activateNightVisionAudio.Setup(this, activateNightVisionSFX);
             }
         }
 
@@ -268,6 +281,11 @@ namespace hb.Cicada
             isCrouching = CharacterInput.crouchInput;
             ApplyCrouching();
 
+            isNightVisionActive = CharacterInput.nightVisionInput;
+            ActivateNightVision();
+
+            
+
             //update gravity and jumping
             if (controller.isGrounded)
             {
@@ -310,12 +328,33 @@ namespace hb.Cicada
             MoveWithMovingPlatforms();
         }
 
-        public void ApplyCrouching()
+        private void ApplyCrouching()
         {
             //set controller height according to if player is crouching
             controller.height = isCrouching ?
             Mathf.Lerp(controller.height, crouchHeight, Time.deltaTime * 15) :
             Mathf.Lerp(controller.height, defaultHeight, Time.deltaTime * 15);
+        }
+
+        private bool wasNightVisionActive = false;
+        private void ActivateNightVision()
+        {
+            if (isNightVisionActive && !wasNightVisionActive)
+            {
+                // Play sound only on activation
+                if (activateNightVisionSFX)
+                    activateNightVisionAudio.PlayOneShot();
+
+                nvgPostProcessing.SetActive(true);
+            }
+            else if (!isNightVisionActive && wasNightVisionActive)
+            {
+                // Optional: handle deactivation here
+                nvgPostProcessing.SetActive(false);
+            }
+
+            // Update the state for the next frame
+            wasNightVisionActive = isNightVisionActive;
         }
 
         public virtual void PlayLandSFX()
@@ -324,6 +363,14 @@ namespace hb.Cicada
 
             if (landSFX)
                 landAudio.PlayOneShot();
+        }
+
+        public virtual void PlayNVGSFX()
+        {
+            activateNightVisionAudio.PlayOneShot();
+
+            //if (activateNightVisionSFX)
+              //  activateNightVisionAudio.PlayOneShot();
         }
 
         public virtual void FixedUpdate()

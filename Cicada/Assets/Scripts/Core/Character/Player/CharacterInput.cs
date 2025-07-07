@@ -73,6 +73,11 @@ namespace hb.Cicada
         public bool crouchInput { get; set; }
 
         /// <summary>
+        /// Is performing Activate NVG input?
+        /// </summary>
+        public bool nightVisionInput { get; set; }
+
+        /// <summary>
         /// Is performing lean right input?
         /// </summary>
         public bool leanRightInput { get; set; }
@@ -252,6 +257,12 @@ namespace hb.Cicada
                     leanRightInput = false;
                     leanLeftInput = !leanLeftInput;
                 }
+            };
+
+            // NVG Active
+            controls.Player.ActivateNVG.canceled += context =>
+            {
+                nightVisionInput = !nightVisionInput;
             };
         }
 

@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: fe0ad163545f89b47813a7b41af4a66a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 278978
+  packageName: FPS Framework 2.0
+  packageVersion: 2.0
+  assetPath: Assets/FPS Framework/Data/Input Actions/Controls.inputactions
+  uploadId: 748107
 ScriptedImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -11,11 +18,4 @@ ScriptedImporter:
   generateWrapperCode: 1
   wrapperCodePath: 
   wrapperClassName: 
-  wrapperCodeNamespace: Akila.FPSFramework
-AssetOrigin:
-  serializedVersion: 1
-  productId: 278978
-  packageName: FPS Framework 2.0
-  packageVersion: 2.0
-  assetPath: Assets/FPS Framework/Data/Input Actions/Controls.inputactions
-  uploadId: 748107
+  wrapperCodeNamespace: hb.Cicada
