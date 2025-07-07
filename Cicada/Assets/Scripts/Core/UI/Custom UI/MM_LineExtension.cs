@@ -17,8 +17,7 @@ namespace hb.Cicada.UI
 
 
         // Temporary *1*
-        [SerializeField] GameObject operationalMenu;
-        [SerializeField] GameObject graphicalMenu;
+
 
         void Start()
         {
@@ -38,12 +37,6 @@ namespace hb.Cicada.UI
             {
                 _current = _target;
                 _animating = false;
-
-                // Temporary *1*.
-                // Replace with "Press Any Key To Start".
-                graphicalMenu.SetActive(false);
-                operationalMenu.SetActive(true);
-
 
                 Destroy(GetComponent<MM_LineExtension>());
             }
