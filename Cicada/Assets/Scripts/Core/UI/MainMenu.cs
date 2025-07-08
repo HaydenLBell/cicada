@@ -39,8 +39,11 @@ namespace hb.Cicada
 
         private void StartProcess()
         {
-            graphicalMenu.SetActive(false);
-            operationalMenu.SetActive(true);
+            if(graphicalMenu && operationalMenu)
+            {
+                graphicalMenu.SetActive(false);
+                operationalMenu.SetActive(true);
+            }
         }
     }
 }

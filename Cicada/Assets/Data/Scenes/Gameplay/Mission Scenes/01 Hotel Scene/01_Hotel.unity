@@ -220174,13 +220174,19 @@ PrefabInstance:
     - target: {fileID: 5949840488172601449, guid: 365989104bab89047b810e46a38f7798,
         type: 3}
       propertyPath: startItems.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 5949840488172601449, guid: 365989104bab89047b810e46a38f7798,
         type: 3}
       propertyPath: 'startItems.Array.data[1]'
       value: 
       objectReference: {fileID: -7770503669698727024, guid: a6b4a73de6608cc458f8e4944ee0075f,
+        type: 3}
+    - target: {fileID: 5949840488172601449, guid: 365989104bab89047b810e46a38f7798,
+        type: 3}
+      propertyPath: 'startItems.Array.data[2]'
+      value: 
+      objectReference: {fileID: 1069960484613499420, guid: 96997abf8353e0d46a7e029c0fea8ba9,
         type: 3}
     - target: {fileID: 7156142527782341216, guid: 365989104bab89047b810e46a38f7798,
         type: 3}

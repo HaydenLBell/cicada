@@ -58,6 +58,12 @@ namespace hb.Cicada
 
             if (isActive)
             {
+                if(WorldManager.Instance != null)
+                {
+                    WorldManager.Instance.SetPlayerInventory(this);
+                }
+                    
+
                 foreach (InventoryItem startItem in startItems)
                 {
                     InventoryItem newItem = Instantiate(startItem, transform);
