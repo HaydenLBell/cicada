@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   replacement: {fileID: 2044694923625134277, guid: 25713e62f4e3b444bb96bba0adf20e98,
     type: 3}
-  firearmHud: {fileID: 6802205737550449059, guid: 0336a53be1116fe48935ea7a38bfc26e,
+  firearmHud: {fileID: 5390211211884308666, guid: 29f9c634efd93154492a3984740341cc,
     type: 3}
   crosshair: {fileID: 2492739817271427264, guid: 84e86c88a365a1c4ebfdf835fd34e678,
     type: 3}

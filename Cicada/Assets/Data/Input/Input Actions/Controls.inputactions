@@ -69,6 +69,15 @@
                     "initialStateCheck": false
                 },
                 {
+                    "name": "Radial Inventory",
+                    "type": "Button",
+                    "id": "31320339-4dbd-4953-b34c-cb9e7fcae5b1",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
                     "name": "Intract",
                     "type": "Button",
                     "id": "affc001e-e802-441c-9d19-01b0dade36d1",
@@ -330,6 +339,28 @@
                     "processors": "",
                     "groups": "Gamepad",
                     "action": "ActivateNVG",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "6f1ee0c5-b857-4c86-b5fe-e0067f109782",
+                    "path": "<Keyboard>/tab",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Keyboard&Mouse",
+                    "action": "Radial Inventory",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "2507ec2e-9830-44fe-be3b-fdc3eaf5b81e",
+                    "path": "<Gamepad>/dpad/up",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Gamepad",
+                    "action": "Radial Inventory",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },

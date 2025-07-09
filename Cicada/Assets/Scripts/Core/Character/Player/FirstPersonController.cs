@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 using UnityEngine;
 using UnityEngine.Events;
 using hb.Cicada.Internal;
+using SimplePieMenu;
 
 namespace hb.Cicada
 {
@@ -141,6 +142,7 @@ namespace hb.Cicada
         public bool isCrouching { get; set; }
 
         public bool isNightVisionActive { get; set; }
+        public bool isInventoryOpen { get; set; }
 
         public bool isActive { get; protected set; } = true;
 
@@ -284,6 +286,19 @@ namespace hb.Cicada
             isNightVisionActive = CharacterInput.nightVisionInput;
             ActivateNightVision();
 
+            isInventoryOpen = CharacterInput.inventoryInput;
+            if (isInventoryOpen)
+            {
+                UIManager.Instance.radialInventory.GetRadialInventoryGameObject().SetActive(true);
+                Cursor.lockState = CursorLockMode.None;
+                Cursor.visible = true;
+            }
+            else
+            {
+                UIManager.Instance.radialInventory.GetRadialInventoryGameObject().SetActive(false);
+                Cursor.lockState = CursorLockMode.Locked;
+                Cursor.visible = false;
+            }
             
 
             //update gravity and jumping

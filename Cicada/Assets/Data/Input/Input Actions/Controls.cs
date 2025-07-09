@@ -157,6 +157,15 @@ namespace hb.Cicada
                     ""initialStateCheck"": false
                 },
                 {
+                    ""name"": ""Radial Inventory"",
+                    ""type"": ""Button"",
+                    ""id"": ""31320339-4dbd-4953-b34c-cb9e7fcae5b1"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
                     ""name"": ""Intract"",
                     ""type"": ""Button"",
                     ""id"": ""affc001e-e802-441c-9d19-01b0dade36d1"",
@@ -418,6 +427,28 @@ namespace hb.Cicada
                     ""processors"": """",
                     ""groups"": ""Gamepad"",
                     ""action"": ""ActivateNVG"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""6f1ee0c5-b857-4c86-b5fe-e0067f109782"",
+                    ""path"": ""<Keyboard>/tab"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""Keyboard&Mouse"",
+                    ""action"": ""Radial Inventory"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""2507ec2e-9830-44fe-be3b-fdc3eaf5b81e"",
+                    ""path"": ""<Gamepad>/dpad/up"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""Gamepad"",
+                    ""action"": ""Radial Inventory"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -1626,6 +1657,7 @@ namespace hb.Cicada
             m_Player_TacticalSprint = m_Player.FindAction("Tactical Sprint", throwIfNotFound: true);
             m_Player_Crouch = m_Player.FindAction("Crouch", throwIfNotFound: true);
             m_Player_ActivateNVG = m_Player.FindAction("ActivateNVG", throwIfNotFound: true);
+            m_Player_RadialInventory = m_Player.FindAction("Radial Inventory", throwIfNotFound: true);
             m_Player_Intract = m_Player.FindAction("Intract", throwIfNotFound: true);
             m_Player_Pickup = m_Player.FindAction("Pickup", throwIfNotFound: true);
             m_Player_SwitchItem = m_Player.FindAction("Switch Item", throwIfNotFound: true);
@@ -1758,6 +1790,7 @@ namespace hb.Cicada
         private readonly InputAction m_Player_TacticalSprint;
         private readonly InputAction m_Player_Crouch;
         private readonly InputAction m_Player_ActivateNVG;
+        private readonly InputAction m_Player_RadialInventory;
         private readonly InputAction m_Player_Intract;
         private readonly InputAction m_Player_Pickup;
         private readonly InputAction m_Player_SwitchItem;
@@ -1814,6 +1847,10 @@ namespace hb.Cicada
             /// Provides access to the underlying input action "Player/ActivateNVG".
             /// </summary>
             public InputAction @ActivateNVG => m_Wrapper.m_Player_ActivateNVG;
+            /// <summary>
+            /// Provides access to the underlying input action "Player/RadialInventory".
+            /// </summary>
+            public InputAction @RadialInventory => m_Wrapper.m_Player_RadialInventory;
             /// <summary>
             /// Provides access to the underlying input action "Player/Intract".
             /// </summary>
@@ -1929,6 +1966,9 @@ namespace hb.Cicada
                 @ActivateNVG.started += instance.OnActivateNVG;
                 @ActivateNVG.performed += instance.OnActivateNVG;
                 @ActivateNVG.canceled += instance.OnActivateNVG;
+                @RadialInventory.started += instance.OnRadialInventory;
+                @RadialInventory.performed += instance.OnRadialInventory;
+                @RadialInventory.canceled += instance.OnRadialInventory;
                 @Intract.started += instance.OnIntract;
                 @Intract.performed += instance.OnIntract;
                 @Intract.canceled += instance.OnIntract;
@@ -2012,6 +2052,9 @@ namespace hb.Cicada
                 @ActivateNVG.started -= instance.OnActivateNVG;
                 @ActivateNVG.performed -= instance.OnActivateNVG;
                 @ActivateNVG.canceled -= instance.OnActivateNVG;
+                @RadialInventory.started -= instance.OnRadialInventory;
+                @RadialInventory.performed -= instance.OnRadialInventory;
+                @RadialInventory.canceled -= instance.OnRadialInventory;
                 @Intract.started -= instance.OnIntract;
                 @Intract.performed -= instance.OnIntract;
                 @Intract.canceled -= instance.OnIntract;
@@ -2681,6 +2724,13 @@ namespace hb.Cicada
             /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
             /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
             void OnActivateNVG(InputAction.CallbackContext context);
+            /// <summary>
+            /// Method invoked when associated input action "Radial Inventory" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+            /// </summary>
+            /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+            /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+            /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+            void OnRadialInventory(InputAction.CallbackContext context);
             /// <summary>
             /// Method invoked when associated input action "Intract" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
             /// </summary>

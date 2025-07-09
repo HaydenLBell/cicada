@@ -15,6 +15,8 @@ namespace hb.Cicada
         public Hitmarker Hitmarker { get; set; }
         public KillFeed KillFeed { get; set; }
 
+        public RadialInventory radialInventory { get; set; }
+
         private void Awake()
         {
             if (Instance == null)
@@ -26,6 +28,7 @@ namespace hb.Cicada
             HealthDisplay = GetComponentInChildren<HealthDisplay>();
             Hitmarker = GetComponentInChildren<Hitmarker>();
             KillFeed = GetComponentInChildren<KillFeed>();
+            radialInventory = GetComponentInChildren<RadialInventory>();
         }
 
         /// <summary>

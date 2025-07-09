@@ -277,7 +277,8 @@ namespace hb.Cicada
             }
             else
             {
-                firearmHUD = Instantiate(preset.firearmHud, transform);
+                //firearmHUD = Instantiate(preset.firearmHud, transform);
+                firearmHUD = Instantiate(preset.firearmHud, UIManager.Instance.transform);
                 firearmHUD.firearm = this;
             }
 
@@ -610,7 +611,7 @@ namespace hb.Cicada
                 // Determine readiness to reload and fire
                 readyToReload = !(remainingAmmoCount >= magazineCapacity || remainingAmmoTypeCount <= 0 || isReloading);
                 readyToFire = (!isReloading || preset.canCancelReloading) && isRotationDefault && remainingAmmoCount > 0
-                    && !IsPlayingRestrictedAnimation() && !FPSFrameworkCore.IsPaused;
+                    && !IsPlayingRestrictedAnimation() && !FPSFrameworkCore.IsPaused && !characterInput.inventoryInput;
             }
         }
 

@@ -77,6 +77,8 @@ namespace hb.Cicada
         /// </summary>
         public bool nightVisionInput { get; set; }
 
+        public bool inventoryInput { get; set; }
+
         /// <summary>
         /// Is performing lean right input?
         /// </summary>
@@ -171,7 +173,8 @@ namespace hb.Cicada
             }
             
             if (FPSFrameworkCore.IsPaused) finalSensitivity = 0;
-            
+            if (inventoryInput) finalSensitivity = 0;
+
             lookInput = addedLookValue + (rawLookInput * finalSensitivity);
 
             this.lookInput = (new Vector2(lookInput.x, lookInput.y) / 200) + addedLookValue;
@@ -257,6 +260,17 @@ namespace hb.Cicada
                     leanRightInput = false;
                     leanLeftInput = !leanLeftInput;
                 }
+            };
+
+            // Inventory.
+            controls.Player.RadialInventory.performed += context =>
+            {
+                    inventoryInput = true;
+            };
+
+            controls.Player.RadialInventory.canceled += context =>
+            {
+                inventoryInput = false;
             };
 
             // NVG Active
