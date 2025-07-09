@@ -17,6 +17,8 @@ namespace hb.Cicada
 
         public RadialInventory radialInventory { get; set; }
 
+        public GameObject FirearmHUDParentGameObject;
+
         private void Awake()
         {
             if (Instance == null)

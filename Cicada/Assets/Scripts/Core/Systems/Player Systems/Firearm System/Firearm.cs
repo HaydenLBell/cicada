@@ -278,7 +278,7 @@ namespace hb.Cicada
             else
             {
                 //firearmHUD = Instantiate(preset.firearmHud, transform);
-                firearmHUD = Instantiate(preset.firearmHud, UIManager.Instance.transform);
+                firearmHUD = Instantiate(preset.firearmHud, UIManager.Instance.FirearmHUDParentGameObject.transform);
                 firearmHUD.firearm = this;
             }
 

@@ -22,6 +22,8 @@ namespace hb.Cicada
 
         public Firearm firearm { get; set; }
 
+        
+
         private void Update()
         {
             if (!firearm)
