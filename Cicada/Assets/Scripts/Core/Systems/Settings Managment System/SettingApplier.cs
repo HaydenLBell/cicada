@@ -338,6 +338,7 @@ namespace hb.Cicada
             if (option == null)
             {
                 Debug.LogError("Option '" + optionName + "' not found in section '" + sectionName + "'.");
+                Debug.Log(this.name);
                 return null;
             }
 
