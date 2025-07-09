@@ -12,6 +12,7 @@ namespace hb.Cicada
         public List<InventoryItem> items = new List<InventoryItem>();
         public List<InventoryCollectable> collectables = new List<InventoryCollectable>();
         public List<InventoryCollectable> keys = new List<InventoryCollectable>();
+        public List<GadgetProfileData> gadgets = new List<GadgetProfileData>();
 
         [Space]
         public InventoryItem defaultItem;

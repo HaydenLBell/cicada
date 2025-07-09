@@ -1,3 +1,4 @@
+using TMPro.Examples;
 using UnityEngine;
 
 namespace hb.Cicada
@@ -7,9 +8,9 @@ namespace hb.Cicada
         #region PROPERTIES
 
         [SerializeField] private GameObject[] weaponLoadout = new GameObject[3];
-        [SerializeField] private GameObject[] toolsLoadout = new GameObject[2];
+        [SerializeField] private GameObject[] gadgetLoadout = new GameObject[2];
 
-        [SerializeField] private GameObject emptyWeapon;
+        [SerializeField] private GameObject emptyItemSlot;
 
         public static WorldManager Instance;
 
@@ -44,6 +45,15 @@ namespace hb.Cicada
             weaponLoadout[2] = weapon;
         }
 
+        public void SetGadget1(GameObject gadget)
+        {
+            gadgetLoadout[0] = gadget;
+        }
+        public void SetGadget2(GameObject gadget)
+        {
+            gadgetLoadout[1] = gadget;
+        }
+
         public void SetPlayerInventory(Inventory player)
         {
             //Inventory player = FindAnyObjectByType<Inventory>();
@@ -62,17 +72,24 @@ namespace hb.Cicada
                 }
             }
 
-            /*if (toolsLoadout != null)
+            if (gadgetLoadout != null)
             {
-                for (int i = 0; i < toolsLoadout.Length; i++)
+                for (int i = 0; i < gadgetLoadout.Length; i++)
                 {
-                    if (toolsLoadout[i].GetComponent<Tool>() != null)
+
+                    if (gadgetLoadout[i].GetComponent<Gadget>().gadgetProfileData != null)
                     {
-                        player.tools.Add(toolsLoadout[i].GetComponent<Tool>());
+
+                        player.gadgets.Add(gadgetLoadout[i].GetComponent<Gadget>().gadgetProfileData);
+
+                    }
+                    else
+                    {
+                        Debug.Log("This means the world manager gadgtets cannot find a component FadgetProf");
                     }
 
                 }
-            }*/
+            }
 
         }
 
