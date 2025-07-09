@@ -35,8 +35,4 @@ MonoBehaviour:
       functionName: SetSoftShadow
       foldout: 1
       selectedFunction: 5
-    - name: Post-Process
-      functionName: SetPostProcssing
-      foldout: 1
-      selectedFunction: 6
   currentSelectedSection: 0

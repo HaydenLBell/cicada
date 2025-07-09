@@ -165,6 +165,7 @@ namespace hb.Cicada
 
         private void Start()
         {
+
             settingsManager = FindObjectOfType<SettingsManager>();
 
             Button button = transform.SearchFor<Button>();
