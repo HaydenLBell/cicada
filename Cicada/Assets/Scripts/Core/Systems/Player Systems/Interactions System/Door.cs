@@ -47,6 +47,10 @@ namespace hb.Cicada
         /// Indicates whether the door is open or closed.
         /// </summary>
         public bool isOpen { get; protected set; }
+
+        [Space(40)]
+        [Header("Non Normal Fields")]
+
         [SerializeField] public bool isLocked;
 
         /// <summary>
@@ -57,9 +61,21 @@ namespace hb.Cicada
         // Key Required
         [SerializeField] KeyProfileData keyRequired;
 
-        /// <summary>
+        [SerializeField] private bool isDouble;
+        [SerializeField] private Door doorPair;
+
+        [Header("Audio")]
+        private Audio doorOpenAudio;
+        private Audio doorCloseAudio;
+        private Audio doorLockedAudio;
+        private Audio doorUnlockedAudio;
+
+        [SerializeField] private AudioProfile doorOpenSFX;
+        [SerializeField] private AudioProfile doorCloseSFX;
+        [SerializeField] private AudioProfile doorLockedSFX;
+        [SerializeField] private AudioProfile doorUnlockedSFX;
+
         /// Initializes the door's default rotation.
-        /// </summary>
         protected virtual void Start()
         {
             defaultRotation = pivot.eulerAngles;
@@ -90,7 +106,29 @@ namespace hb.Cicada
             
         }
 
+        private void OnEnable()
+        {
+            // AUDIO SET UP
+            doorOpenAudio = new Audio();
+            doorOpenAudio.Setup(this, doorOpenSFX);
 
+            doorCloseAudio = new Audio();
+            doorCloseAudio.Setup(this, doorCloseSFX);
+
+            if (isLocked)
+            {
+                doorLockedAudio = new Audio();
+                doorLockedAudio.Setup(this, doorLockedSFX);
+                
+                doorUnlockedAudio = new Audio();
+                doorUnlockedAudio.Setup(this, doorUnlockedSFX);
+
+            }
+
+            
+
+
+        }
 
         /// <summary>
         /// Smoothly rotates the door towards the target rotation on every frame update.
@@ -135,6 +173,11 @@ namespace hb.Cicada
                 // Toggle the door state (open/close)
                 isOpen = !isOpen;
 
+                if (isDouble)
+                {
+                    doorPair.Interact(source);
+                }
+
                 if (isOpen)
                 {
                     // Calculate the direction from the source to the door and set the target rotation
@@ -142,22 +185,31 @@ namespace hb.Cicada
                     targetRotation.x = -Mathf.Sign(Vector3.Dot(transform.right, dir)) * openRotation.x;
                     targetRotation.y = -Mathf.Sign(Vector3.Dot(transform.right, dir)) * openRotation.y;
                     targetRotation.z = -Mathf.Sign(Vector3.Dot(transform.right, dir)) * openRotation.z;
+
+                    doorOpenAudio.PlayOneShot();
                 }
                 else
                 {
                     // Reset the target rotation to zero when the door is closed
                     targetRotation = Vector3.zero;
+                    
+                    doorCloseAudio.PlayOneShot();
                 }
             }
             else
             {
                 if (hasKey(source))
                 {
+                    doorUnlockedAudio.PlayOneShot();
                     isLocked = false;
                     interactionName = "Open";
                 }
+                else
+                {
+                    doorLockedAudio.PlayOneShot();
+                }
 
-
+                
             }
         }
 
